@@ -1,0 +1,73 @@
+view,panel,category,series,value,sort_order
+Headline,,Provision ($m),,870.83,1
+Headline,,Loans outstanding ($m),,9510.39,2
+Headline,,Coverage (%),,9.16,3
+Headline,,Stage 2 share (%),,8.05,4
+By stage,,Stage 1: performing,Share of loans (%),90.78,0
+By stage,,Stage 1: performing,Share of expected loss (%),62.55,0
+Coverage by stage,,Stage 1: performing,,6.31,0
+By stage,,Stage 2: risk has risen,Share of loans (%),8.05,1
+By stage,,Stage 2: risk has risen,Share of expected loss (%),25.28,1
+Coverage by stage,,Stage 2: risk has risen,,28.75,1
+By stage,,Stage 3: in default,Share of loans (%),1.17,2
+By stage,,Stage 3: in default,Share of expected loss (%),12.17,2
+Coverage by stage,,Stage 3: in default,,95.21,2
+By trigger,,Payment missed (1 to 89 days),,154.32,0
+By trigger,,In default (90+ days),,106.01,1
+By trigger,,Credit score has fallen,,65.69,2
+By scenario,,Upside,,796.38,0
+By scenario,,Baseline,,803.62,1
+By scenario,,Adverse,,978.73,2
+By scenario,,Severely adverse,,1169.81,3
+By scenario,,Probability-weighted,,870.83,4
+Coverage by grade,,Grade A,,4.21,0
+Coverage by grade,,Grade B,,7.22,1
+Coverage by grade,,Grade C,,10.43,2
+Coverage by grade,,Grade D,,13.71,3
+Coverage by grade,,Grade E,,16.5,4
+Coverage by grade,,Grade F,,20.16,5
+Coverage by grade,,Grade G,,22.98,6
+Coverage by year of issue,,2015,,8.87,2
+Coverage by year of issue,,2016,,10.33,3
+Coverage by year of issue,,2017,,10.46,4
+Coverage by year of issue,,2018,,8.5,5
+Back-test,As at March 2017,Band 01,Predicted 12-month loss ($m),10.96,1
+Back-test,As at March 2017,Band 01,Loss that followed ($m),11.31,1
+Back-test,As at March 2017,Band 02,Predicted 12-month loss ($m),20.87,2
+Back-test,As at March 2017,Band 02,Loss that followed ($m),22.23,2
+Back-test,As at March 2017,Band 03,Predicted 12-month loss ($m),28.46,3
+Back-test,As at March 2017,Band 03,Loss that followed ($m),29.86,3
+Back-test,As at March 2017,Band 04,Predicted 12-month loss ($m),35.25,4
+Back-test,As at March 2017,Band 04,Loss that followed ($m),36.54,4
+Back-test,As at March 2017,Band 05,Predicted 12-month loss ($m),42.72,5
+Back-test,As at March 2017,Band 05,Loss that followed ($m),45.63,5
+Back-test,As at March 2017,Band 06,Predicted 12-month loss ($m),51.15,6
+Back-test,As at March 2017,Band 06,Loss that followed ($m),55.41,6
+Back-test,As at March 2017,Band 07,Predicted 12-month loss ($m),60.73,7
+Back-test,As at March 2017,Band 07,Loss that followed ($m),64.96,7
+Back-test,As at March 2017,Band 08,Predicted 12-month loss ($m),74.44,8
+Back-test,As at March 2017,Band 08,Loss that followed ($m),80.43,8
+Back-test,As at March 2017,Band 09,Predicted 12-month loss ($m),93.89,9
+Back-test,As at March 2017,Band 09,Loss that followed ($m),98.65,9
+Back-test,As at March 2017,Band 10,Predicted 12-month loss ($m),145.22,10
+Back-test,As at March 2017,Band 10,Loss that followed ($m),157.44,10
+Back-test,As at March 2018,Band 01,Predicted 12-month loss ($m),10.79,1
+Back-test,As at March 2018,Band 01,Loss that followed ($m),12.97,1
+Back-test,As at March 2018,Band 02,Predicted 12-month loss ($m),20.67,2
+Back-test,As at March 2018,Band 02,Loss that followed ($m),24.12,2
+Back-test,As at March 2018,Band 03,Predicted 12-month loss ($m),29.04,3
+Back-test,As at March 2018,Band 03,Loss that followed ($m),33.74,3
+Back-test,As at March 2018,Band 04,Predicted 12-month loss ($m),36.0,4
+Back-test,As at March 2018,Band 04,Loss that followed ($m),40.82,4
+Back-test,As at March 2018,Band 05,Predicted 12-month loss ($m),43.5,5
+Back-test,As at March 2018,Band 05,Loss that followed ($m),49.41,5
+Back-test,As at March 2018,Band 06,Predicted 12-month loss ($m),51.85,6
+Back-test,As at March 2018,Band 06,Loss that followed ($m),60.19,6
+Back-test,As at March 2018,Band 07,Predicted 12-month loss ($m),61.97,7
+Back-test,As at March 2018,Band 07,Loss that followed ($m),69.5,7
+Back-test,As at March 2018,Band 08,Predicted 12-month loss ($m),75.03,8
+Back-test,As at March 2018,Band 08,Loss that followed ($m),85.87,8
+Back-test,As at March 2018,Band 09,Predicted 12-month loss ($m),95.46,9
+Back-test,As at March 2018,Band 09,Loss that followed ($m),106.82,9
+Back-test,As at March 2018,Band 10,Predicted 12-month loss ($m),150.77,10
+Back-test,As at March 2018,Band 10,Loss that followed ($m),168.95,10
