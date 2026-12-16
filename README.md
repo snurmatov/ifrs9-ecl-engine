@@ -41,7 +41,7 @@ Losses over the 12 months after each date ran at 7.0% of balances. My first vers
 ![ECL by scenario](output/chart_ecl_by_scenario.png)
 ![Hazards](output/chart_hazards.png)
 
-The two-page memo is in [`output/ECL_memo.pdf`](output/ECL_memo.pdf).
+The two-page memo is in [`output/ECL_memo.pdf`](output/ECL_memo.pdf). The results are also on a [Tableau Public dashboard](https://public.tableau.com/views/IFRS9expectedcreditlossengine/IFRS9expectedcreditlossona9_5bnconsumerloanbookLendingClub31March2019).
 
 ## Method
 
@@ -150,6 +150,6 @@ python make_memo.py
 pytest
 ```
 
-The run takes about five minutes. `output/` holds the Excel pack (17 sheets), the charts, the memo and three extracts for the Tableau dashboard. `data/` holds the macro series and the scenario paths with their sources.
+The run takes about five minutes. `output/` holds the Excel pack (17 sheets), the charts, the memo and the extracts behind the Tableau dashboard. `data/` holds the macro series and the scenario paths with their sources.
 
 Shukurullo Nurmatov, December 2026
