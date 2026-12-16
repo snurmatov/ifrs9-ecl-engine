@@ -1,0 +1,1351 @@
+scenario,stage_label,trigger,grade,term,vintage,loans,exposure,ecl
+Adverse,Stage 1,Stage 1,A,36,2015,5,2305.44,0.0
+Adverse,Stage 1,Stage 1,A,36,2016,17552,3.2986664e+07,552087.8376809435
+Adverse,Stage 1,Stage 1,A,36,2017,47598,3.2230605e+08,11597250.361817917
+Adverse,Stage 1,Stage 1,A,36,2018,108362,1.2927827e+09,53519869.62272746
+Adverse,Stage 1,Stage 1,A,60,2014,213,579150.56,9900.122548263174
+Adverse,Stage 1,Stage 1,A,60,2015,1368,8.3784445e+06,282851.1970599259
+Adverse,Stage 1,Stage 1,A,60,2016,2189,2.0985462e+07,950829.2097662537
+Adverse,Stage 1,Stage 1,A,60,2017,1858,3.0180014e+07,1634533.5593279905
+Adverse,Stage 1,Stage 1,A,60,2018,11528,2.4978822e+08,11516556.92976254
+Adverse,Stage 1,Stage 1,B,36,2015,8,3063.6301,0.6118490737960971
+Adverse,Stage 1,Stage 1,B,36,2016,27749,5.5746376e+07,1565504.1878416664
+Adverse,Stage 1,Stage 1,B,36,2017,59485,3.508952e+08,18824168.791460957
+Adverse,Stage 1,Stage 1,B,36,2018,82094,8.72104e+08,54124107.81038337
+Adverse,Stage 1,Stage 1,B,60,2014,1781,5.0342165e+06,108385.53221428576
+Adverse,Stage 1,Stage 1,B,60,2015,9612,6.2945804e+07,2669042.2965816706
+Adverse,Stage 1,Stage 1,B,60,2016,10166,1.09897736e+08,6284277.1697102925
+Adverse,Stage 1,Stage 1,B,60,2017,17030,2.8042253e+08,19711712.21679158
+Adverse,Stage 1,Stage 1,B,60,2018,37666,7.749395e+08,54152654.63702663
+Adverse,Stage 1,Stage 1,C,36,2015,8,3705.3398,23.37343596028337
+Adverse,Stage 1,Stage 1,C,36,2016,18634,4.033412e+07,1580830.382925165
+Adverse,Stage 1,Stage 1,C,36,2017,40174,2.387072e+08,17067332.964851625
+Adverse,Stage 1,Stage 1,C,36,2018,59726,6.070598e+08,48312028.40101771
+Adverse,Stage 1,Stage 1,C,60,2014,3276,7.837952e+06,195331.38184849604
+Adverse,Stage 1,Stage 1,C,60,2015,13203,9.0414584e+07,5156908.794374456
+Adverse,Stage 1,Stage 1,C,60,2016,16465,1.8084205e+08,13891746.760083802
+Adverse,Stage 1,Stage 1,C,60,2017,34477,5.3556243e+08,49333087.417586304
+Adverse,Stage 1,Stage 1,C,60,2018,42384,8.298492e+08,79531353.916266
+Adverse,Stage 1,Stage 1,D,36,2015,7,4881.55,3.9262184019650035
+Adverse,Stage 1,Stage 1,D,36,2016,5940,1.519307e+07,779497.7930758637
+Adverse,Stage 1,Stage 1,D,36,2017,13227,8.74704e+07,7664827.899693526
+Adverse,Stage 1,Stage 1,D,36,2018,25869,2.5556002e+08,23585217.256383747
+Adverse,Stage 1,Stage 1,D,60,2013,3,2671.9001,0.0
+Adverse,Stage 1,Stage 1,D,60,2014,2745,6.4917745e+06,188717.51820022892
+Adverse,Stage 1,Stage 1,D,60,2015,7044,5.097389e+07,3689794.8694163007
+Adverse,Stage 1,Stage 1,D,60,2016,7161,8.379206e+07,8270092.2186173415
+Adverse,Stage 1,Stage 1,D,60,2017,11438,1.7945326e+08,21664885.057638705
+Adverse,Stage 1,Stage 1,D,60,2018,25815,4.772892e+08,59889727.79080409
+Adverse,Stage 1,Stage 1,E,36,2015,3,1403.39,0.0
+Adverse,Stage 1,Stage 1,E,36,2016,1152,2.5764585e+06,152310.86029915183
+Adverse,Stage 1,Stage 1,E,36,2017,3094,2.1650784e+07,2170139.2296209796
+Adverse,Stage 1,Stage 1,E,36,2018,6458,5.988265e+07,5659735.459599181
+Adverse,Stage 1,Stage 1,E,60,2014,1332,3.5303e+06,124599.12870788062
+Adverse,Stage 1,Stage 1,E,60,2015,4653,3.5146332e+07,2898924.7033685376
+Adverse,Stage 1,Stage 1,E,60,2016,3799,4.6617484e+07,5470190.149155235
+Adverse,Stage 1,Stage 1,E,60,2017,4099,6.5380084e+07,9351153.256345667
+Adverse,Stage 1,Stage 1,E,60,2018,6883,1.2587809e+08,18928226.50983369
+Adverse,Stage 1,Stage 1,F,36,2016,219,393161.25,22783.140818818814
+Adverse,Stage 1,Stage 1,F,36,2017,358,2.5970985e+06,292866.47940271127
+Adverse,Stage 1,Stage 1,F,36,2018,194,1.2765796e+06,149909.6863276628
+Adverse,Stage 1,Stage 1,F,60,2014,330,991871.44,39827.80262530556
+Adverse,Stage 1,Stage 1,F,60,2015,1099,9.012186e+06,840005.1719620633
+Adverse,Stage 1,Stage 1,F,60,2016,1267,1.5972942e+07,2154175.365462504
+Adverse,Stage 1,Stage 1,F,60,2017,1429,2.3646436e+07,3892778.3902346063
+Adverse,Stage 1,Stage 1,F,60,2018,1832,3.415888e+07,5671351.087880977
+Adverse,Stage 1,Stage 1,G,36,2015,2,1833.5701,0.0
+Adverse,Stage 1,Stage 1,G,36,2016,25,53079.64,2727.2184651568277
+Adverse,Stage 1,Stage 1,G,36,2017,156,1.4284436e+06,172751.54316376112
+Adverse,Stage 1,Stage 1,G,36,2018,70,630096.9,76138.00678622635
+Adverse,Stage 1,Stage 1,G,60,2013,1,507.28,0.0
+Adverse,Stage 1,Stage 1,G,60,2014,99,271032.28,11122.916719698269
+Adverse,Stage 1,Stage 1,G,60,2015,167,1.3949885e+06,145115.67782894493
+Adverse,Stage 1,Stage 1,G,60,2016,316,3.9577705e+06,586389.3340700131
+Adverse,Stage 1,Stage 1,G,60,2017,718,1.3070621e+07,2376603.533707038
+Adverse,Stage 1,Stage 1,G,60,2018,343,7.060819e+06,1157972.8589960807
+Adverse,Stage 2,Credit score has fallen,A,36,2015,1,1380.39,0.0
+Adverse,Stage 2,Credit score has fallen,A,36,2016,976,1.3744906e+06,33982.769683184175
+Adverse,Stage 2,Credit score has fallen,A,36,2017,1347,7.1158465e+06,474711.2991701705
+Adverse,Stage 2,Credit score has fallen,A,36,2018,1040,1.0117522e+07,1050675.309249034
+Adverse,Stage 2,Credit score has fallen,A,60,2014,13,39993.22,956.0876977728012
+Adverse,Stage 2,Credit score has fallen,A,60,2015,34,223380.44,13518.35250813836
+Adverse,Stage 2,Credit score has fallen,A,60,2016,79,708551.6,69971.47497461838
+Adverse,Stage 2,Credit score has fallen,A,60,2017,38,558532.1,93820.54127294614
+Adverse,Stage 2,Credit score has fallen,A,60,2018,35,774230.0,144157.16102495237
+Adverse,Stage 2,Credit score has fallen,B,36,2015,14,6839.09,0.0
+Adverse,Stage 2,Credit score has fallen,B,36,2016,4427,6.795986e+06,238540.12049838205
+Adverse,Stage 2,Credit score has fallen,B,36,2017,5837,2.690776e+07,2131656.992123774
+Adverse,Stage 2,Credit score has fallen,B,36,2018,2994,2.54026e+07,3042253.3503677156
+Adverse,Stage 2,Credit score has fallen,B,60,2014,155,392977.97,10441.103447729887
+Adverse,Stage 2,Credit score has fallen,B,60,2015,682,4.0640852e+06,266962.8197710642
+Adverse,Stage 2,Credit score has fallen,B,60,2016,622,6.0303375e+06,680033.3329793303
+Adverse,Stage 2,Credit score has fallen,B,60,2017,612,9.483561e+06,1680746.8437045407
+Adverse,Stage 2,Credit score has fallen,B,60,2018,481,9.691052e+06,2181980.4988118187
+Adverse,Stage 2,Credit score has fallen,C,36,2015,7,3033.04,0.23512373370146758
+Adverse,Stage 2,Credit score has fallen,C,36,2016,5040,8.241845e+06,381570.06909728696
+Adverse,Stage 2,Credit score has fallen,C,36,2017,7443,3.4405384e+07,3361981.4482178274
+Adverse,Stage 2,Credit score has fallen,C,36,2018,4506,3.601594e+07,5053101.819553094
+Adverse,Stage 2,Credit score has fallen,C,60,2014,559,1.163942e+06,35478.693230730234
+Adverse,Stage 2,Credit score has fallen,C,60,2015,1912,1.2011832e+07,974340.6160087633
+Adverse,Stage 2,Credit score has fallen,C,60,2016,2197,2.2030076e+07,2999080.185966642
+Adverse,Stage 2,Credit score has fallen,C,60,2017,3084,4.270226e+07,8297008.396630448
+Adverse,Stage 2,Credit score has fallen,C,60,2018,1447,2.5692156e+07,6278309.766276979
+Adverse,Stage 2,Credit score has fallen,D,36,2015,8,4409.23,0.0
+Adverse,Stage 2,Credit score has fallen,D,36,2016,2138,3.9037552e+06,220227.78855267892
+Adverse,Stage 2,Credit score has fallen,D,36,2017,3233,1.6157603e+07,1839227.9359625836
+Adverse,Stage 2,Credit score has fallen,D,36,2018,2908,2.1958632e+07,3390208.6849286514
+Adverse,Stage 2,Credit score has fallen,D,60,2014,688,1.4680684e+06,51062.470865790674
+Adverse,Stage 2,Credit score has fallen,D,60,2015,1542,1.0104923e+07,993373.0347575053
+Adverse,Stage 2,Credit score has fallen,D,60,2016,1523,1.6546065e+07,2683485.373849173
+Adverse,Stage 2,Credit score has fallen,D,60,2017,1666,2.3643316e+07,5417877.317218062
+Adverse,Stage 2,Credit score has fallen,D,60,2018,1638,2.746055e+07,7593807.898238644
+Adverse,Stage 2,Credit score has fallen,E,36,2016,536,912983.3,60522.21317027892
+Adverse,Stage 2,Credit score has fallen,E,36,2017,991,5.144535e+06,654144.4046060692
+Adverse,Stage 2,Credit score has fallen,E,36,2018,843,5.1230365e+06,797677.7747052641
+Adverse,Stage 2,Credit score has fallen,E,60,2014,392,981678.0,39119.90538931599
+Adverse,Stage 2,Credit score has fallen,E,60,2015,1281,8.92766e+06,971796.5270737085
+Adverse,Stage 2,Credit score has fallen,E,60,2016,988,1.0885235e+07,1970145.1888901733
+Adverse,Stage 2,Credit score has fallen,E,60,2017,760,1.0995878e+07,2813021.167786184
+Adverse,Stage 2,Credit score has fallen,E,60,2018,610,1.0232391e+07,3114508.028847391
+Adverse,Stage 2,Credit score has fallen,F,36,2016,140,183049.19,10957.631445100715
+Adverse,Stage 2,Credit score has fallen,F,36,2017,134,713454.25,95015.62443784632
+Adverse,Stage 2,Credit score has fallen,F,36,2018,35,157655.03,28842.66922917058
+Adverse,Stage 2,Credit score has fallen,F,60,2014,121,333200.7,14750.092816496202
+Adverse,Stage 2,Credit score has fallen,F,60,2015,368,2.9233282e+06,339274.97286356095
+Adverse,Stage 2,Credit score has fallen,F,60,2016,378,4.53215e+06,919118.0579421695
+Adverse,Stage 2,Credit score has fallen,F,60,2017,329,4.88297e+06,1344668.5597398367
+Adverse,Stage 2,Credit score has fallen,F,60,2018,215,3.770471e+06,1163741.288747845
+Adverse,Stage 2,Credit score has fallen,G,36,2016,24,21389.3,1574.6867718007704
+Adverse,Stage 2,Credit score has fallen,G,36,2017,52,393026.1,53909.706936612216
+Adverse,Stage 2,Credit score has fallen,G,36,2018,17,78058.75,12892.042573041617
+Adverse,Stage 2,Credit score has fallen,G,60,2014,43,113237.02,5432.633571097768
+Adverse,Stage 2,Credit score has fallen,G,60,2015,71,532053.9,69291.67344139138
+Adverse,Stage 2,Credit score has fallen,G,60,2016,118,1.487769e+06,325290.3921000694
+Adverse,Stage 2,Credit score has fallen,G,60,2017,191,3.0675688e+06,900788.6029609398
+Adverse,Stage 2,Credit score has fallen,G,60,2018,42,716736.44,224896.15616246784
+Adverse,Stage 2,Hardship plan,C,36,2016,1,4263.62,198.62306737202522
+Adverse,Stage 2,Hardship plan,C,36,2018,1,25665.48,3923.0168460209534
+Adverse,Stage 2,Hardship plan,C,60,2015,1,9806.05,797.6751675790001
+Adverse,Stage 2,Hardship plan,D,36,2017,1,5872.35,833.5325636120581
+Adverse,Stage 2,PD has risen since origination,A,36,2017,24,146769.94,8956.149782459968
+Adverse,Stage 2,PD has risen since origination,A,36,2018,102,1.0071915e+06,71075.68149618854
+Adverse,Stage 2,PD has risen since origination,A,60,2017,1,31329.24,3360.8301056360683
+Adverse,Stage 2,PD has risen since origination,A,60,2018,3,78790.71,7933.524053800746
+Adverse,Stage 2,PD has risen since origination,B,36,2017,8,31845.33,1981.987007422755
+Adverse,Stage 2,PD has risen since origination,B,36,2018,23,180623.6,11813.14836353433
+Adverse,Stage 2,PD has risen since origination,B,60,2016,2,20199.55,1331.1080068045985
+Adverse,Stage 2,PD has risen since origination,B,60,2017,8,126056.35,11555.50542700851
+Adverse,Stage 2,PD has risen since origination,B,60,2018,5,88279.09,9844.955244942159
+Adverse,Stage 2,PD has risen since origination,C,36,2017,1,942.69,62.80087435067246
+Adverse,Stage 2,PD has risen since origination,C,36,2018,2,24724.512,1852.881824885433
+Adverse,Stage 2,PD has risen since origination,C,60,2017,3,42197.63,3942.160856574605
+Adverse,Stage 2,PD has risen since origination,C,60,2018,1,10798.45,1281.4074829699664
+Adverse,Stage 2,PD has risen since origination,D,60,2018,1,30262.5,2924.9607812175936
+Adverse,Stage 2,PD has risen since origination,E,36,2018,1,703.21,43.464531661000485
+Adverse,Stage 2,Payment missed (1 to 89 days),A,36,2015,2,1893.42,574.0997320823244
+Adverse,Stage 2,Payment missed (1 to 89 days),A,36,2016,288,714814.3,389670.1593133231
+Adverse,Stage 2,Payment missed (1 to 89 days),A,36,2017,548,4.4359145e+06,2468693.542354656
+Adverse,Stage 2,Payment missed (1 to 89 days),A,36,2018,700,9.367133e+06,5386100.838450974
+Adverse,Stage 2,Payment missed (1 to 89 days),A,60,2014,2,6105.4,3247.4261962622936
+Adverse,Stage 2,Payment missed (1 to 89 days),A,60,2015,18,126404.38,71786.34762329528
+Adverse,Stage 2,Payment missed (1 to 89 days),A,60,2016,28,316103.6,190011.10207880623
+Adverse,Stage 2,Payment missed (1 to 89 days),A,60,2017,19,314388.12,189792.50735436068
+Adverse,Stage 2,Payment missed (1 to 89 days),A,60,2018,51,1.0849929e+06,659935.5751070115
+Adverse,Stage 2,Payment missed (1 to 89 days),B,36,2015,15,14676.71,5877.506470717352
+Adverse,Stage 2,Payment missed (1 to 89 days),B,36,2016,1002,2.6400345e+06,1426142.730045451
+Adverse,Stage 2,Payment missed (1 to 89 days),B,36,2017,1586,1.1359336e+07,6320471.446364882
+Adverse,Stage 2,Payment missed (1 to 89 days),B,36,2018,1366,1.7061962e+07,10114744.417091902
+Adverse,Stage 2,Payment missed (1 to 89 days),B,60,2013,1,803.55,245.96681584966197
+Adverse,Stage 2,Payment missed (1 to 89 days),B,60,2014,34,132425.61,76146.03105742633
+Adverse,Stage 2,Payment missed (1 to 89 days),B,60,2015,205,1.4541698e+06,781289.4459003733
+Adverse,Stage 2,Payment missed (1 to 89 days),B,60,2016,218,2.4915392e+06,1356344.1248632167
+Adverse,Stage 2,Payment missed (1 to 89 days),B,60,2017,341,6.052679e+06,3423936.5679666926
+Adverse,Stage 2,Payment missed (1 to 89 days),B,60,2018,483,1.1059172e+07,6529663.466876295
+Adverse,Stage 2,Payment missed (1 to 89 days),C,36,2015,9,5882.0,2739.6069080891834
+Adverse,Stage 2,Payment missed (1 to 89 days),C,36,2016,1116,3.443082e+06,1803974.6302017714
+Adverse,Stage 2,Payment missed (1 to 89 days),C,36,2017,1985,1.4480531e+07,8053249.875504982
+Adverse,Stage 2,Payment missed (1 to 89 days),C,36,2018,1703,2.0102924e+07,11602522.7014252
+Adverse,Stage 2,Payment missed (1 to 89 days),C,60,2013,2,564.72003,178.09964815509701
+Adverse,Stage 2,Payment missed (1 to 89 days),C,60,2014,119,332280.0,175813.002336195
+Adverse,Stage 2,Payment missed (1 to 89 days),C,60,2015,510,3.9046198e+06,2063586.6524415554
+Adverse,Stage 2,Payment missed (1 to 89 days),C,60,2016,650,7.3374365e+06,4015494.5240342407
+Adverse,Stage 2,Payment missed (1 to 89 days),C,60,2017,1367,2.3195286e+07,13034491.276848618
+Adverse,Stage 2,Payment missed (1 to 89 days),C,60,2018,1044,2.2009474e+07,12726491.367174163
+Adverse,Stage 2,Payment missed (1 to 89 days),D,36,2015,9,7960.88,2578.577106223597
+Adverse,Stage 2,Payment missed (1 to 89 days),D,36,2016,584,2.0619516e+06,1087847.6320759153
+Adverse,Stage 2,Payment missed (1 to 89 days),D,36,2017,1002,8.275184e+06,4472623.7836890295
+Adverse,Stage 2,Payment missed (1 to 89 days),D,36,2018,1168,1.3805167e+07,8036753.495659042
+Adverse,Stage 2,Payment missed (1 to 89 days),D,60,2014,148,443482.25,220544.26085455803
+Adverse,Stage 2,Payment missed (1 to 89 days),D,60,2015,401,3.1669672e+06,1671633.2291779737
+Adverse,Stage 2,Payment missed (1 to 89 days),D,60,2016,480,6.0606325e+06,3178001.255519335
+Adverse,Stage 2,Payment missed (1 to 89 days),D,60,2017,746,1.2654592e+07,6978939.7680757
+Adverse,Stage 2,Payment missed (1 to 89 days),D,60,2018,951,1.8597298e+07,10921420.33752711
+Adverse,Stage 2,Payment missed (1 to 89 days),E,36,2015,3,1669.78,664.061304112945
+Adverse,Stage 2,Payment missed (1 to 89 days),E,36,2016,158,591261.9,292105.5257455389
+Adverse,Stage 2,Payment missed (1 to 89 days),E,36,2017,306,2.771062e+06,1511414.7019332526
+Adverse,Stage 2,Payment missed (1 to 89 days),E,36,2018,344,3.4662308e+06,2111642.9167270637
+Adverse,Stage 2,Payment missed (1 to 89 days),E,60,2014,112,406867.12,179674.34595394248
+Adverse,Stage 2,Payment missed (1 to 89 days),E,60,2015,333,2.8973738e+06,1449288.1019730764
+Adverse,Stage 2,Payment missed (1 to 89 days),E,60,2016,369,5.099937e+06,2776335.365659651
+Adverse,Stage 2,Payment missed (1 to 89 days),E,60,2017,396,6.9639395e+06,3823463.3898799205
+Adverse,Stage 2,Payment missed (1 to 89 days),E,60,2018,416,7.8621965e+06,4640442.345645864
+Adverse,Stage 2,Payment missed (1 to 89 days),F,36,2015,2,411.93,257.6018198327511
+Adverse,Stage 2,Payment missed (1 to 89 days),F,36,2016,30,94432.95,46517.299376214454
+Adverse,Stage 2,Payment missed (1 to 89 days),F,36,2017,52,617777.9,328903.36709848756
+Adverse,Stage 2,Payment missed (1 to 89 days),F,36,2018,18,186570.83,109153.7812216916
+Adverse,Stage 2,Payment missed (1 to 89 days),F,60,2014,39,140195.14,60957.257513922974
+Adverse,Stage 2,Payment missed (1 to 89 days),F,60,2015,100,921110.94,475777.41991137736
+Adverse,Stage 2,Payment missed (1 to 89 days),F,60,2016,158,2.4685938e+06,1246579.0374354369
+Adverse,Stage 2,Payment missed (1 to 89 days),F,60,2017,194,3.5394518e+06,1971919.375103729
+Adverse,Stage 2,Payment missed (1 to 89 days),F,60,2018,143,2.871343e+06,1690595.0460747404
+Adverse,Stage 2,Payment missed (1 to 89 days),G,36,2015,1,924.28,569.5365928496988
+Adverse,Stage 2,Payment missed (1 to 89 days),G,36,2016,8,27634.59,13666.751113992003
+Adverse,Stage 2,Payment missed (1 to 89 days),G,36,2017,31,402114.94,215602.42626940238
+Adverse,Stage 2,Payment missed (1 to 89 days),G,36,2018,7,84969.31,43322.358334618635
+Adverse,Stage 2,Payment missed (1 to 89 days),G,60,2014,13,40716.6,19311.733801193655
+Adverse,Stage 2,Payment missed (1 to 89 days),G,60,2015,19,183368.22,88405.43141123178
+Adverse,Stage 2,Payment missed (1 to 89 days),G,60,2016,39,553056.9,250322.63131294062
+Adverse,Stage 2,Payment missed (1 to 89 days),G,60,2017,110,2.093167e+06,1133602.4466306458
+Adverse,Stage 2,Payment missed (1 to 89 days),G,60,2018,29,657627.56,391244.8267711664
+Adverse,Stage 3,Stage 3,A,36,2015,5,4732.87,4392.146007838726
+Adverse,Stage 3,Stage 3,A,36,2016,132,384435.62,356944.59644915786
+Adverse,Stage 3,Stage 3,A,36,2017,228,1.9588344e+06,1818599.5928988906
+Adverse,Stage 3,Stage 3,A,36,2018,217,3.1058965e+06,2883201.6279546544
+Adverse,Stage 3,Stage 3,A,60,2014,1,4269.61,3995.894875919506
+Adverse,Stage 3,Stage 3,A,60,2015,6,42886.1,40074.35667176188
+Adverse,Stage 3,Stage 3,A,60,2016,14,152028.19,142041.39752705453
+Adverse,Stage 3,Stage 3,A,60,2017,10,213101.31,199138.1797877491
+Adverse,Stage 3,Stage 3,A,60,2018,12,276935.2,258432.74544219466
+Adverse,Stage 3,Stage 3,B,36,2015,13,5348.61,4994.603128302412
+Adverse,Stage 3,Stage 3,B,36,2016,444,1.3948742e+06,1305608.5030355705
+Adverse,Stage 3,Stage 3,B,36,2017,764,5.5377685e+06,5186103.013734459
+Adverse,Stage 3,Stage 3,B,36,2018,529,6.81357e+06,6383396.6004217975
+Adverse,Stage 3,Stage 3,B,60,2014,10,36346.4,34259.90015921294
+Adverse,Stage 3,Stage 3,B,60,2015,87,679404.94,638685.4798153471
+Adverse,Stage 3,Stage 3,B,60,2016,93,1.0986049e+06,1033221.3861430428
+Adverse,Stage 3,Stage 3,B,60,2017,147,2.597131e+06,2444426.204598118
+Adverse,Stage 3,Stage 3,B,60,2018,181,4.345576e+06,4094956.8073082194
+Adverse,Stage 3,Stage 3,C,36,2015,9,5014.64,4723.282404592605
+Adverse,Stage 3,Stage 3,C,36,2016,434,1.4220269e+06,1341913.9096901324
+Adverse,Stage 3,Stage 3,C,36,2017,846,6.158537e+06,5817594.153376974
+Adverse,Stage 3,Stage 3,C,36,2018,659,8.144447e+06,7702410.467314804
+Adverse,Stage 3,Stage 3,C,60,2014,34,116715.24,110782.4595066845
+Adverse,Stage 3,Stage 3,C,60,2015,210,1.6676791e+06,1580427.9280725196
+Adverse,Stage 3,Stage 3,C,60,2016,293,3.5008515e+06,3322740.091482452
+Adverse,Stage 3,Stage 3,C,60,2017,584,9.575743e+06,9101493.78055526
+Adverse,Stage 3,Stage 3,C,60,2018,412,8.883794e+06,8445482.693474673
+Adverse,Stage 3,Stage 3,D,36,2015,2,697.55,662.7776612662483
+Adverse,Stage 3,Stage 3,D,36,2016,180,613338.1,585548.2089698527
+Adverse,Stage 3,Stage 3,D,36,2017,407,3.3205148e+06,3172519.1746489643
+Adverse,Stage 3,Stage 3,D,36,2018,472,5.384813e+06,5155085.390243265
+Adverse,Stage 3,Stage 3,D,60,2014,51,193268.75,184805.85077057086
+Adverse,Stage 3,Stage 3,D,60,2015,127,1.04366106e+06,997030.7878093383
+Adverse,Stage 3,Stage 3,D,60,2016,183,2.2528855e+06,2162950.9309650837
+Adverse,Stage 3,Stage 3,D,60,2017,302,5.2305945e+06,5025430.383633832
+Adverse,Stage 3,Stage 3,D,60,2018,407,8.037635e+06,7734727.07745696
+Adverse,Stage 3,Stage 3,E,36,2015,1,1431.69,1368.2998850850472
+Adverse,Stage 3,Stage 3,E,36,2016,61,179246.34,173037.53695180576
+Adverse,Stage 3,Stage 3,E,36,2017,127,1.216842e+06,1178687.5272966013
+Adverse,Stage 3,Stage 3,E,36,2018,145,1.5104288e+06,1464461.341538077
+Adverse,Stage 3,Stage 3,E,60,2014,27,103335.22,99586.51875763597
+Adverse,Stage 3,Stage 3,E,60,2015,110,1.0041731e+06,965200.9366658786
+Adverse,Stage 3,Stage 3,E,60,2016,139,1.8571385e+06,1802614.9603816392
+Adverse,Stage 3,Stage 3,E,60,2017,146,2.3635602e+06,2304969.4974970645
+Adverse,Stage 3,Stage 3,E,60,2018,175,3.261771e+06,3185300.2796974406
+Adverse,Stage 3,Stage 3,F,36,2016,14,57979.38,56596.51785152094
+Adverse,Stage 3,Stage 3,F,36,2017,15,115806.1,113760.8967865708
+Adverse,Stage 3,Stage 3,F,36,2018,6,21424.57,21026.564561613304
+Adverse,Stage 3,Stage 3,F,60,2013,1,286.36,278.86447536878325
+Adverse,Stage 3,Stage 3,F,60,2014,6,32371.76,31498.583797744748
+Adverse,Stage 3,Stage 3,F,60,2015,32,350617.3,340765.7854397452
+Adverse,Stage 3,Stage 3,F,60,2016,54,745395.1,729380.676021699
+Adverse,Stage 3,Stage 3,F,60,2017,76,1.2611839e+06,1244644.3608042165
+Adverse,Stage 3,Stage 3,F,60,2018,63,1.2143026e+06,1197241.188038196
+Adverse,Stage 3,Stage 3,G,36,2016,3,13134.25,12893.718411134214
+Adverse,Stage 3,Stage 3,G,36,2017,12,180371.8,177504.67989087792
+Adverse,Stage 3,Stage 3,G,36,2018,4,29808.309,29325.34660964717
+Adverse,Stage 3,Stage 3,G,60,2014,3,6296.57,6151.978105147832
+Adverse,Stage 3,Stage 3,G,60,2015,11,135912.8,133286.97678596227
+Adverse,Stage 3,Stage 3,G,60,2016,16,195211.86,192474.4829361945
+Adverse,Stage 3,Stage 3,G,60,2017,54,969455.75,958924.6336227811
+Adverse,Stage 3,Stage 3,G,60,2018,15,309098.9,305677.4985172169
+Baseline,Stage 1,Stage 1,A,36,2015,5,2305.44,0.0
+Baseline,Stage 1,Stage 1,A,36,2016,17552,3.2986664e+07,448814.65512465884
+Baseline,Stage 1,Stage 1,A,36,2017,47598,3.2230605e+08,8858647.389999118
+Baseline,Stage 1,Stage 1,A,36,2018,108362,1.2927827e+09,39924244.51001966
+Baseline,Stage 1,Stage 1,A,60,2014,213,579150.56,7930.622179741614
+Baseline,Stage 1,Stage 1,A,60,2015,1368,8.3784445e+06,216320.60902420615
+Baseline,Stage 1,Stage 1,A,60,2016,2189,2.0985462e+07,721826.0081454987
+Baseline,Stage 1,Stage 1,A,60,2017,1858,3.0180014e+07,1225106.489318677
+Baseline,Stage 1,Stage 1,A,60,2018,11528,2.4978822e+08,8484067.753948098
+Baseline,Stage 1,Stage 1,B,36,2015,8,3063.6301,0.547326537365848
+Baseline,Stage 1,Stage 1,B,36,2016,27749,5.5746376e+07,1273969.5998873117
+Baseline,Stage 1,Stage 1,B,36,2017,59485,3.508952e+08,14465467.165566908
+Baseline,Stage 1,Stage 1,B,36,2018,82094,8.72104e+08,40665852.59575877
+Baseline,Stage 1,Stage 1,B,60,2014,1781,5.0342165e+06,87200.37958844691
+Baseline,Stage 1,Stage 1,B,60,2015,9612,6.2945804e+07,2048883.1588137166
+Baseline,Stage 1,Stage 1,B,60,2016,10166,1.09897736e+08,4769392.425066646
+Baseline,Stage 1,Stage 1,B,60,2017,17030,2.8042253e+08,14843386.690631779
+Baseline,Stage 1,Stage 1,B,60,2018,37666,7.749395e+08,40326233.250126615
+Baseline,Stage 1,Stage 1,C,36,2015,8,3705.3398,20.95318604728077
+Baseline,Stage 1,Stage 1,C,36,2016,18634,4.033412e+07,1287887.2426180856
+Baseline,Stage 1,Stage 1,C,36,2017,40174,2.387072e+08,13183555.692696117
+Baseline,Stage 1,Stage 1,C,36,2018,59726,6.070598e+08,36456901.20381123
+Baseline,Stage 1,Stage 1,C,60,2014,3276,7.837952e+06,158337.8021010965
+Baseline,Stage 1,Stage 1,C,60,2015,13203,9.0414584e+07,3970531.143422625
+Baseline,Stage 1,Stage 1,C,60,2016,16465,1.8084205e+08,10579288.73949725
+Baseline,Stage 1,Stage 1,C,60,2017,34477,5.3556243e+08,37379557.903958194
+Baseline,Stage 1,Stage 1,C,60,2018,42384,8.298492e+08,59715155.73256073
+Baseline,Stage 1,Stage 1,D,36,2015,7,4881.55,3.5159712269448358
+Baseline,Stage 1,Stage 1,D,36,2016,5940,1.519307e+07,635751.4000735721
+Baseline,Stage 1,Stage 1,D,36,2017,13227,8.74704e+07,5945258.870962867
+Baseline,Stage 1,Stage 1,D,36,2018,25869,2.5556002e+08,17862302.21542627
+Baseline,Stage 1,Stage 1,D,60,2013,3,2671.9001,0.0
+Baseline,Stage 1,Stage 1,D,60,2014,2745,6.4917745e+06,153894.68304700992
+Baseline,Stage 1,Stage 1,D,60,2015,7044,5.097389e+07,2853046.198266854
+Baseline,Stage 1,Stage 1,D,60,2016,7161,8.379206e+07,6332710.462049648
+Baseline,Stage 1,Stage 1,D,60,2017,11438,1.7945326e+08,16518527.731453601
+Baseline,Stage 1,Stage 1,D,60,2018,25815,4.772892e+08,45320366.46127363
+Baseline,Stage 1,Stage 1,E,36,2015,3,1403.39,0.0
+Baseline,Stage 1,Stage 1,E,36,2016,1152,2.5764585e+06,125014.94286508716
+Baseline,Stage 1,Stage 1,E,36,2017,3094,2.1650784e+07,1690897.3666826
+Baseline,Stage 1,Stage 1,E,36,2018,6458,5.988265e+07,4279705.441307838
+Baseline,Stage 1,Stage 1,E,60,2014,1332,3.5303e+06,101691.07365790462
+Baseline,Stage 1,Stage 1,E,60,2015,4653,3.5146332e+07,2247612.5590556283
+Baseline,Stage 1,Stage 1,E,60,2016,3799,4.6617484e+07,4211940.6032627765
+Baseline,Stage 1,Stage 1,E,60,2017,4099,6.5380084e+07,7176055.860623853
+Baseline,Stage 1,Stage 1,E,60,2018,6883,1.2587809e+08,14420858.623447318
+Baseline,Stage 1,Stage 1,F,36,2016,219,393161.25,18918.279057242617
+Baseline,Stage 1,Stage 1,F,36,2017,358,2.5970985e+06,229033.37401632668
+Baseline,Stage 1,Stage 1,F,36,2018,194,1.2765796e+06,114297.43841726039
+Baseline,Stage 1,Stage 1,F,60,2014,330,991871.44,32471.06310990143
+Baseline,Stage 1,Stage 1,F,60,2015,1099,9.012186e+06,653197.2307713729
+Baseline,Stage 1,Stage 1,F,60,2016,1267,1.5972942e+07,1665392.927286903
+Baseline,Stage 1,Stage 1,F,60,2017,1429,2.3646436e+07,3004507.040212587
+Baseline,Stage 1,Stage 1,F,60,2018,1832,3.415888e+07,4349336.580246057
+Baseline,Stage 1,Stage 1,G,36,2015,2,1833.5701,0.0
+Baseline,Stage 1,Stage 1,G,36,2016,25,53079.64,2245.1883320378665
+Baseline,Stage 1,Stage 1,G,36,2017,156,1.4284436e+06,135131.3520581566
+Baseline,Stage 1,Stage 1,G,36,2018,70,630096.9,57966.74909468345
+Baseline,Stage 1,Stage 1,G,60,2013,1,507.28,0.0
+Baseline,Stage 1,Stage 1,G,60,2014,99,271032.28,9137.892989738324
+Baseline,Stage 1,Stage 1,G,60,2015,167,1.3949885e+06,113266.41327638132
+Baseline,Stage 1,Stage 1,G,60,2016,316,3.9577705e+06,454307.91946854145
+Baseline,Stage 1,Stage 1,G,60,2017,718,1.3070621e+07,1840121.1955645678
+Baseline,Stage 1,Stage 1,G,60,2018,343,7.060819e+06,888258.3030149365
+Baseline,Stage 2,Credit score has fallen,A,36,2015,1,1380.39,0.0
+Baseline,Stage 2,Credit score has fallen,A,36,2016,976,1.3744906e+06,27812.6224278618
+Baseline,Stage 2,Credit score has fallen,A,36,2017,1347,7.1158465e+06,356508.83445153537
+Baseline,Stage 2,Credit score has fallen,A,36,2018,1040,1.0117522e+07,763749.7770999813
+Baseline,Stage 2,Credit score has fallen,A,60,2014,13,39993.22,764.2362120618338
+Baseline,Stage 2,Credit score has fallen,A,60,2015,34,223380.44,10145.442648860666
+Baseline,Stage 2,Credit score has fallen,A,60,2016,79,708551.6,51246.282431385334
+Baseline,Stage 2,Credit score has fallen,A,60,2017,38,558532.1,69214.0656562506
+Baseline,Stage 2,Credit score has fallen,A,60,2018,35,774230.0,108263.9830855553
+Baseline,Stage 2,Credit score has fallen,B,36,2015,14,6839.09,0.0
+Baseline,Stage 2,Credit score has fallen,B,36,2016,4427,6.795986e+06,195299.4561118619
+Baseline,Stage 2,Credit score has fallen,B,36,2017,5837,2.690776e+07,1611916.3363572254
+Baseline,Stage 2,Credit score has fallen,B,36,2018,2994,2.54026e+07,2232061.41514406
+Baseline,Stage 2,Credit score has fallen,B,60,2014,155,392977.97,8429.0474293493
+Baseline,Stage 2,Credit score has fallen,B,60,2015,682,4.0640852e+06,201126.0414770363
+Baseline,Stage 2,Credit score has fallen,B,60,2016,622,6.0303375e+06,500576.96430446603
+Baseline,Stage 2,Credit score has fallen,B,60,2017,612,9.483561e+06,1248016.0147930868
+Baseline,Stage 2,Credit score has fallen,B,60,2018,481,9.691052e+06,1654134.615983642
+Baseline,Stage 2,Credit score has fallen,C,36,2015,7,3033.04,0.21039705626778957
+Baseline,Stage 2,Credit score has fallen,C,36,2016,5040,8.241845e+06,311804.83686194674
+Baseline,Stage 2,Credit score has fallen,C,36,2017,7443,3.4405384e+07,2559534.3580312035
+Baseline,Stage 2,Credit score has fallen,C,36,2018,4506,3.601594e+07,3729895.7279015514
+Baseline,Stage 2,Credit score has fallen,C,60,2014,559,1.163942e+06,28773.84082526497
+Baseline,Stage 2,Credit score has fallen,C,60,2015,1912,1.2011832e+07,735854.5786359144
+Baseline,Stage 2,Credit score has fallen,C,60,2016,2197,2.2030076e+07,2218953.24748115
+Baseline,Stage 2,Credit score has fallen,C,60,2017,3084,4.270226e+07,6197561.828335743
+Baseline,Stage 2,Credit score has fallen,C,60,2018,1447,2.5692156e+07,4786453.537294719
+Baseline,Stage 2,Credit score has fallen,D,36,2015,8,4409.23,0.0
+Baseline,Stage 2,Credit score has fallen,D,36,2016,2138,3.9037552e+06,180288.72790318224
+Baseline,Stage 2,Credit score has fallen,D,36,2017,3233,1.6157603e+07,1405540.5700705373
+Baseline,Stage 2,Credit score has fallen,D,36,2018,2908,2.1958632e+07,2517545.9627114614
+Baseline,Stage 2,Credit score has fallen,D,60,2014,688,1.4680684e+06,41659.94226374656
+Baseline,Stage 2,Credit score has fallen,D,60,2015,1542,1.0104923e+07,754206.3811056592
+Baseline,Stage 2,Credit score has fallen,D,60,2016,1523,1.6546065e+07,2003797.7326162197
+Baseline,Stage 2,Credit score has fallen,D,60,2017,1666,2.3643316e+07,4092478.344881282
+Baseline,Stage 2,Credit score has fallen,D,60,2018,1638,2.746055e+07,5844989.703033476
+Baseline,Stage 2,Credit score has fallen,E,36,2016,536,912983.3,49584.458009137255
+Baseline,Stage 2,Credit score has fallen,E,36,2017,991,5.144535e+06,502952.930766629
+Baseline,Stage 2,Credit score has fallen,E,36,2018,843,5.1230365e+06,591646.4978392757
+Baseline,Stage 2,Credit score has fallen,E,60,2014,392,981678.0,31913.365793019755
+Baseline,Stage 2,Credit score has fallen,E,60,2015,1281,8.92766e+06,740761.738179146
+Baseline,Stage 2,Credit score has fallen,E,60,2016,988,1.0885235e+07,1482337.7199449188
+Baseline,Stage 2,Credit score has fallen,E,60,2017,760,1.0995878e+07,2145741.0391796404
+Baseline,Stage 2,Credit score has fallen,E,60,2018,610,1.0232391e+07,2419604.385518066
+Baseline,Stage 2,Credit score has fallen,F,36,2016,140,183049.19,9102.291128497882
+Baseline,Stage 2,Credit score has fallen,F,36,2017,134,713454.25,73582.687834005
+Baseline,Stage 2,Credit score has fallen,F,36,2018,35,157655.03,21735.88920680887
+Baseline,Stage 2,Credit score has fallen,F,60,2014,121,333200.7,12038.02697421883
+Baseline,Stage 2,Credit score has fallen,F,60,2015,368,2.9233282e+06,259563.2079171854
+Baseline,Stage 2,Credit score has fallen,F,60,2016,378,4.53215e+06,696013.9042097628
+Baseline,Stage 2,Credit score has fallen,F,60,2017,329,4.88297e+06,1032109.7045788154
+Baseline,Stage 2,Credit score has fallen,F,60,2018,215,3.770471e+06,905555.1119399734
+Baseline,Stage 2,Credit score has fallen,G,36,2016,24,21389.3,1294.7813847395876
+Baseline,Stage 2,Credit score has fallen,G,36,2017,52,393026.1,41602.90794101832
+Baseline,Stage 2,Credit score has fallen,G,36,2018,17,78058.75,9588.974174900219
+Baseline,Stage 2,Credit score has fallen,G,60,2014,43,113237.02,4450.803353597962
+Baseline,Stage 2,Credit score has fallen,G,60,2015,71,532053.9,53303.56200721568
+Baseline,Stage 2,Credit score has fallen,G,60,2016,118,1.487769e+06,247804.28030123326
+Baseline,Stage 2,Credit score has fallen,G,60,2017,191,3.0675688e+06,695568.6437979769
+Baseline,Stage 2,Credit score has fallen,G,60,2018,42,716736.44,175304.9929976232
+Baseline,Stage 2,Hardship plan,C,36,2016,1,4263.62,165.22963142276808
+Baseline,Stage 2,Hardship plan,C,36,2018,1,25665.48,2905.7663632055446
+Baseline,Stage 2,Hardship plan,C,60,2015,1,9806.05,588.8596150759793
+Baseline,Stage 2,Hardship plan,D,36,2017,1,5872.35,644.8194301184653
+Baseline,Stage 2,PD has risen since origination,A,36,2017,24,146769.94,6567.6917726608
+Baseline,Stage 2,PD has risen since origination,A,36,2018,102,1.0071915e+06,50816.1353031882
+Baseline,Stage 2,PD has risen since origination,A,60,2017,1,31329.24,2433.1229353943863
+Baseline,Stage 2,PD has risen since origination,A,60,2018,3,78790.71,5779.59615989954
+Baseline,Stage 2,PD has risen since origination,B,36,2017,8,31845.33,1468.0189002639786
+Baseline,Stage 2,PD has risen since origination,B,36,2018,23,180623.6,8436.280883156876
+Baseline,Stage 2,PD has risen since origination,B,60,2016,2,20199.55,954.6894945137158
+Baseline,Stage 2,PD has risen since origination,B,60,2017,8,126056.35,8321.276204003198
+Baseline,Stage 2,PD has risen since origination,B,60,2018,5,88279.09,7179.97049231772
+Baseline,Stage 2,PD has risen since origination,C,36,2017,1,942.69,45.91333408908075
+Baseline,Stage 2,PD has risen since origination,C,36,2018,2,24724.512,1327.4671240128548
+Baseline,Stage 2,PD has risen since origination,C,60,2017,3,42197.63,2854.181352099367
+Baseline,Stage 2,PD has risen since origination,C,60,2018,1,10798.45,936.0657415844274
+Baseline,Stage 2,PD has risen since origination,D,60,2018,1,30262.5,2120.921524084501
+Baseline,Stage 2,PD has risen since origination,E,36,2018,1,703.21,31.04999997966702
+Baseline,Stage 2,Payment missed (1 to 89 days),A,36,2015,2,1893.42,574.0997320823244
+Baseline,Stage 2,Payment missed (1 to 89 days),A,36,2016,288,714814.3,389670.1593133231
+Baseline,Stage 2,Payment missed (1 to 89 days),A,36,2017,548,4.4359145e+06,2468693.542354656
+Baseline,Stage 2,Payment missed (1 to 89 days),A,36,2018,700,9.367133e+06,5386100.838450974
+Baseline,Stage 2,Payment missed (1 to 89 days),A,60,2014,2,6105.4,3247.4261962622936
+Baseline,Stage 2,Payment missed (1 to 89 days),A,60,2015,18,126404.38,71786.34762329528
+Baseline,Stage 2,Payment missed (1 to 89 days),A,60,2016,28,316103.6,190011.10207880623
+Baseline,Stage 2,Payment missed (1 to 89 days),A,60,2017,19,314388.12,189792.50735436068
+Baseline,Stage 2,Payment missed (1 to 89 days),A,60,2018,51,1.0849929e+06,659935.5751070115
+Baseline,Stage 2,Payment missed (1 to 89 days),B,36,2015,15,14676.71,5877.506470717352
+Baseline,Stage 2,Payment missed (1 to 89 days),B,36,2016,1002,2.6400345e+06,1426142.730045451
+Baseline,Stage 2,Payment missed (1 to 89 days),B,36,2017,1586,1.1359336e+07,6320471.446364882
+Baseline,Stage 2,Payment missed (1 to 89 days),B,36,2018,1366,1.7061962e+07,10114744.417091902
+Baseline,Stage 2,Payment missed (1 to 89 days),B,60,2013,1,803.55,245.96681584966197
+Baseline,Stage 2,Payment missed (1 to 89 days),B,60,2014,34,132425.61,76146.03105742633
+Baseline,Stage 2,Payment missed (1 to 89 days),B,60,2015,205,1.4541698e+06,781289.4459003733
+Baseline,Stage 2,Payment missed (1 to 89 days),B,60,2016,218,2.4915392e+06,1356344.1248632167
+Baseline,Stage 2,Payment missed (1 to 89 days),B,60,2017,341,6.052679e+06,3423936.5679666926
+Baseline,Stage 2,Payment missed (1 to 89 days),B,60,2018,483,1.1059172e+07,6529663.466876295
+Baseline,Stage 2,Payment missed (1 to 89 days),C,36,2015,9,5882.0,2739.6069080891834
+Baseline,Stage 2,Payment missed (1 to 89 days),C,36,2016,1116,3.443082e+06,1803974.6302017714
+Baseline,Stage 2,Payment missed (1 to 89 days),C,36,2017,1985,1.4480531e+07,8053249.875504982
+Baseline,Stage 2,Payment missed (1 to 89 days),C,36,2018,1703,2.0102924e+07,11602522.7014252
+Baseline,Stage 2,Payment missed (1 to 89 days),C,60,2013,2,564.72003,178.09964815509701
+Baseline,Stage 2,Payment missed (1 to 89 days),C,60,2014,119,332280.0,175813.002336195
+Baseline,Stage 2,Payment missed (1 to 89 days),C,60,2015,510,3.9046198e+06,2063586.6524415554
+Baseline,Stage 2,Payment missed (1 to 89 days),C,60,2016,650,7.3374365e+06,4015494.5240342407
+Baseline,Stage 2,Payment missed (1 to 89 days),C,60,2017,1367,2.3195286e+07,13034491.276848618
+Baseline,Stage 2,Payment missed (1 to 89 days),C,60,2018,1044,2.2009474e+07,12726491.367174163
+Baseline,Stage 2,Payment missed (1 to 89 days),D,36,2015,9,7960.88,2578.577106223597
+Baseline,Stage 2,Payment missed (1 to 89 days),D,36,2016,584,2.0619516e+06,1087847.6320759153
+Baseline,Stage 2,Payment missed (1 to 89 days),D,36,2017,1002,8.275184e+06,4472623.7836890295
+Baseline,Stage 2,Payment missed (1 to 89 days),D,36,2018,1168,1.3805167e+07,8036753.495659042
+Baseline,Stage 2,Payment missed (1 to 89 days),D,60,2014,148,443482.25,220544.26085455803
+Baseline,Stage 2,Payment missed (1 to 89 days),D,60,2015,401,3.1669672e+06,1671633.2291779737
+Baseline,Stage 2,Payment missed (1 to 89 days),D,60,2016,480,6.0606325e+06,3178001.255519335
+Baseline,Stage 2,Payment missed (1 to 89 days),D,60,2017,746,1.2654592e+07,6978939.7680757
+Baseline,Stage 2,Payment missed (1 to 89 days),D,60,2018,951,1.8597298e+07,10921420.33752711
+Baseline,Stage 2,Payment missed (1 to 89 days),E,36,2015,3,1669.78,664.061304112945
+Baseline,Stage 2,Payment missed (1 to 89 days),E,36,2016,158,591261.9,292105.5257455389
+Baseline,Stage 2,Payment missed (1 to 89 days),E,36,2017,306,2.771062e+06,1511414.7019332526
+Baseline,Stage 2,Payment missed (1 to 89 days),E,36,2018,344,3.4662308e+06,2111642.9167270637
+Baseline,Stage 2,Payment missed (1 to 89 days),E,60,2014,112,406867.12,179674.34595394248
+Baseline,Stage 2,Payment missed (1 to 89 days),E,60,2015,333,2.8973738e+06,1449288.1019730764
+Baseline,Stage 2,Payment missed (1 to 89 days),E,60,2016,369,5.099937e+06,2776335.365659651
+Baseline,Stage 2,Payment missed (1 to 89 days),E,60,2017,396,6.9639395e+06,3823463.3898799205
+Baseline,Stage 2,Payment missed (1 to 89 days),E,60,2018,416,7.8621965e+06,4640442.345645864
+Baseline,Stage 2,Payment missed (1 to 89 days),F,36,2015,2,411.93,257.6018198327511
+Baseline,Stage 2,Payment missed (1 to 89 days),F,36,2016,30,94432.95,46517.299376214454
+Baseline,Stage 2,Payment missed (1 to 89 days),F,36,2017,52,617777.9,328903.36709848756
+Baseline,Stage 2,Payment missed (1 to 89 days),F,36,2018,18,186570.83,109153.7812216916
+Baseline,Stage 2,Payment missed (1 to 89 days),F,60,2014,39,140195.14,60957.257513922974
+Baseline,Stage 2,Payment missed (1 to 89 days),F,60,2015,100,921110.94,475777.41991137736
+Baseline,Stage 2,Payment missed (1 to 89 days),F,60,2016,158,2.4685938e+06,1246579.0374354369
+Baseline,Stage 2,Payment missed (1 to 89 days),F,60,2017,194,3.5394518e+06,1971919.375103729
+Baseline,Stage 2,Payment missed (1 to 89 days),F,60,2018,143,2.871343e+06,1690595.0460747404
+Baseline,Stage 2,Payment missed (1 to 89 days),G,36,2015,1,924.28,569.5365928496988
+Baseline,Stage 2,Payment missed (1 to 89 days),G,36,2016,8,27634.59,13666.751113992003
+Baseline,Stage 2,Payment missed (1 to 89 days),G,36,2017,31,402114.94,215602.42626940238
+Baseline,Stage 2,Payment missed (1 to 89 days),G,36,2018,7,84969.31,43322.358334618635
+Baseline,Stage 2,Payment missed (1 to 89 days),G,60,2014,13,40716.6,19311.733801193655
+Baseline,Stage 2,Payment missed (1 to 89 days),G,60,2015,19,183368.22,88405.43141123178
+Baseline,Stage 2,Payment missed (1 to 89 days),G,60,2016,39,553056.9,250322.63131294062
+Baseline,Stage 2,Payment missed (1 to 89 days),G,60,2017,110,2.093167e+06,1133602.4466306458
+Baseline,Stage 2,Payment missed (1 to 89 days),G,60,2018,29,657627.56,391244.8267711664
+Baseline,Stage 3,Stage 3,A,36,2015,5,4732.87,4392.146007838726
+Baseline,Stage 3,Stage 3,A,36,2016,132,384435.62,356944.59644915786
+Baseline,Stage 3,Stage 3,A,36,2017,228,1.9588344e+06,1818599.5928988906
+Baseline,Stage 3,Stage 3,A,36,2018,217,3.1058965e+06,2883201.6279546544
+Baseline,Stage 3,Stage 3,A,60,2014,1,4269.61,3995.894875919506
+Baseline,Stage 3,Stage 3,A,60,2015,6,42886.1,40074.35667176188
+Baseline,Stage 3,Stage 3,A,60,2016,14,152028.19,142041.39752705453
+Baseline,Stage 3,Stage 3,A,60,2017,10,213101.31,199138.1797877491
+Baseline,Stage 3,Stage 3,A,60,2018,12,276935.2,258432.74544219466
+Baseline,Stage 3,Stage 3,B,36,2015,13,5348.61,4994.603128302412
+Baseline,Stage 3,Stage 3,B,36,2016,444,1.3948742e+06,1305608.5030355705
+Baseline,Stage 3,Stage 3,B,36,2017,764,5.5377685e+06,5186103.013734459
+Baseline,Stage 3,Stage 3,B,36,2018,529,6.81357e+06,6383396.6004217975
+Baseline,Stage 3,Stage 3,B,60,2014,10,36346.4,34259.90015921294
+Baseline,Stage 3,Stage 3,B,60,2015,87,679404.94,638685.4798153471
+Baseline,Stage 3,Stage 3,B,60,2016,93,1.0986049e+06,1033221.3861430428
+Baseline,Stage 3,Stage 3,B,60,2017,147,2.597131e+06,2444426.204598118
+Baseline,Stage 3,Stage 3,B,60,2018,181,4.345576e+06,4094956.8073082194
+Baseline,Stage 3,Stage 3,C,36,2015,9,5014.64,4723.282404592605
+Baseline,Stage 3,Stage 3,C,36,2016,434,1.4220269e+06,1341913.9096901324
+Baseline,Stage 3,Stage 3,C,36,2017,846,6.158537e+06,5817594.153376974
+Baseline,Stage 3,Stage 3,C,36,2018,659,8.144447e+06,7702410.467314804
+Baseline,Stage 3,Stage 3,C,60,2014,34,116715.24,110782.4595066845
+Baseline,Stage 3,Stage 3,C,60,2015,210,1.6676791e+06,1580427.9280725196
+Baseline,Stage 3,Stage 3,C,60,2016,293,3.5008515e+06,3322740.091482452
+Baseline,Stage 3,Stage 3,C,60,2017,584,9.575743e+06,9101493.78055526
+Baseline,Stage 3,Stage 3,C,60,2018,412,8.883794e+06,8445482.693474673
+Baseline,Stage 3,Stage 3,D,36,2015,2,697.55,662.7776612662483
+Baseline,Stage 3,Stage 3,D,36,2016,180,613338.1,585548.2089698527
+Baseline,Stage 3,Stage 3,D,36,2017,407,3.3205148e+06,3172519.1746489643
+Baseline,Stage 3,Stage 3,D,36,2018,472,5.384813e+06,5155085.390243265
+Baseline,Stage 3,Stage 3,D,60,2014,51,193268.75,184805.85077057086
+Baseline,Stage 3,Stage 3,D,60,2015,127,1.04366106e+06,997030.7878093383
+Baseline,Stage 3,Stage 3,D,60,2016,183,2.2528855e+06,2162950.9309650837
+Baseline,Stage 3,Stage 3,D,60,2017,302,5.2305945e+06,5025430.383633832
+Baseline,Stage 3,Stage 3,D,60,2018,407,8.037635e+06,7734727.07745696
+Baseline,Stage 3,Stage 3,E,36,2015,1,1431.69,1368.2998850850472
+Baseline,Stage 3,Stage 3,E,36,2016,61,179246.34,173037.53695180576
+Baseline,Stage 3,Stage 3,E,36,2017,127,1.216842e+06,1178687.5272966013
+Baseline,Stage 3,Stage 3,E,36,2018,145,1.5104288e+06,1464461.341538077
+Baseline,Stage 3,Stage 3,E,60,2014,27,103335.22,99586.51875763597
+Baseline,Stage 3,Stage 3,E,60,2015,110,1.0041731e+06,965200.9366658786
+Baseline,Stage 3,Stage 3,E,60,2016,139,1.8571385e+06,1802614.9603816392
+Baseline,Stage 3,Stage 3,E,60,2017,146,2.3635602e+06,2304969.4974970645
+Baseline,Stage 3,Stage 3,E,60,2018,175,3.261771e+06,3185300.2796974406
+Baseline,Stage 3,Stage 3,F,36,2016,14,57979.38,56596.51785152094
+Baseline,Stage 3,Stage 3,F,36,2017,15,115806.1,113760.8967865708
+Baseline,Stage 3,Stage 3,F,36,2018,6,21424.57,21026.564561613304
+Baseline,Stage 3,Stage 3,F,60,2013,1,286.36,278.86447536878325
+Baseline,Stage 3,Stage 3,F,60,2014,6,32371.76,31498.583797744748
+Baseline,Stage 3,Stage 3,F,60,2015,32,350617.3,340765.7854397452
+Baseline,Stage 3,Stage 3,F,60,2016,54,745395.1,729380.676021699
+Baseline,Stage 3,Stage 3,F,60,2017,76,1.2611839e+06,1244644.3608042165
+Baseline,Stage 3,Stage 3,F,60,2018,63,1.2143026e+06,1197241.188038196
+Baseline,Stage 3,Stage 3,G,36,2016,3,13134.25,12893.718411134214
+Baseline,Stage 3,Stage 3,G,36,2017,12,180371.8,177504.67989087792
+Baseline,Stage 3,Stage 3,G,36,2018,4,29808.309,29325.34660964717
+Baseline,Stage 3,Stage 3,G,60,2014,3,6296.57,6151.978105147832
+Baseline,Stage 3,Stage 3,G,60,2015,11,135912.8,133286.97678596227
+Baseline,Stage 3,Stage 3,G,60,2016,16,195211.86,192474.4829361945
+Baseline,Stage 3,Stage 3,G,60,2017,54,969455.75,958924.6336227811
+Baseline,Stage 3,Stage 3,G,60,2018,15,309098.9,305677.4985172169
+Probability-weighted,Stage 1,Stage 1,A,36,2015,5,2305.44,0.0
+Probability-weighted,Stage 1,Stage 1,A,36,2016,17552,3.2986664e+07,488814.0911837696
+Probability-weighted,Stage 1,Stage 1,A,36,2017,47598,3.2230605e+08,9916851.148431737
+Probability-weighted,Stage 1,Stage 1,A,36,2018,108362,1.2927827e+09,45174675.86135517
+Probability-weighted,Stage 1,Stage 1,A,60,2014,213,579150.56,8692.886125114626
+Probability-weighted,Stage 1,Stage 1,A,60,2015,1368,8.3784445e+06,242040.32908580892
+Probability-weighted,Stage 1,Stage 1,A,60,2016,2189,2.0985462e+07,810307.5031455781
+Probability-weighted,Stage 1,Stage 1,A,60,2017,1858,3.0180014e+07,1383205.3614407897
+Probability-weighted,Stage 1,Stage 1,A,60,2018,11528,2.4978822e+08,9655099.420401908
+Probability-weighted,Stage 1,Stage 1,B,36,2015,8,3063.6301,0.5726081054401002
+Probability-weighted,Stage 1,Stage 1,B,36,2016,27749,5.5746376e+07,1386817.3268014702
+Probability-weighted,Stage 1,Stage 1,B,36,2017,59485,3.508952e+08,16148017.557500845
+Probability-weighted,Stage 1,Stage 1,B,36,2018,82094,8.72104e+08,45857335.60687035
+Probability-weighted,Stage 1,Stage 1,B,60,2014,1781,5.0342165e+06,95399.4325726883
+Probability-weighted,Stage 1,Stage 1,B,60,2015,9612,6.2945804e+07,2288517.648473261
+Probability-weighted,Stage 1,Stage 1,B,60,2016,10166,1.09897736e+08,5354324.194000157
+Probability-weighted,Stage 1,Stage 1,B,60,2017,17030,2.8042253e+08,16721620.121854443
+Probability-weighted,Stage 1,Stage 1,B,60,2018,37666,7.749395e+08,45658486.436734796
+Probability-weighted,Stage 1,Stage 1,C,36,2015,8,3705.3398,21.901237616475854
+Probability-weighted,Stage 1,Stage 1,C,36,2016,18634,4.033412e+07,1401200.5412061946
+Probability-weighted,Stage 1,Stage 1,C,36,2017,40174,2.387072e+08,14681273.223071039
+Probability-weighted,Stage 1,Stage 1,C,36,2018,59726,6.070598e+08,41025426.87816338
+Probability-weighted,Stage 1,Stage 1,C,60,2014,3276,7.837952e+06,172657.91488910795
+Probability-weighted,Stage 1,Stage 1,C,60,2015,13203,9.0414584e+07,4428599.169145474
+Probability-weighted,Stage 1,Stage 1,C,60,2016,16465,1.8084205e+08,11857021.934477618
+Probability-weighted,Stage 1,Stage 1,C,60,2017,34477,5.3556243e+08,41986564.5633968
+Probability-weighted,Stage 1,Stage 1,C,60,2018,42384,8.298492e+08,67347001.46903607
+Probability-weighted,Stage 1,Stage 1,D,36,2015,7,4881.55,3.6766938068792
+Probability-weighted,Stage 1,Stage 1,D,36,2016,5940,1.519307e+07,691312.2121823326
+Probability-weighted,Stage 1,Stage 1,D,36,2017,13227,8.74704e+07,6607806.593810088
+Probability-weighted,Stage 1,Stage 1,D,36,2018,25869,2.5556002e+08,20066055.936649714
+Probability-weighted,Stage 1,Stage 1,D,60,2013,3,2671.9001,0.0
+Probability-weighted,Stage 1,Stage 1,D,60,2014,2745,6.4917745e+06,167375.73016085557
+Probability-weighted,Stage 1,Stage 1,D,60,2015,7044,5.097389e+07,3175867.59453737
+Probability-weighted,Stage 1,Stage 1,D,60,2016,7161,8.379206e+07,7079223.42062583
+Probability-weighted,Stage 1,Stage 1,D,60,2017,11438,1.7945326e+08,18499196.521136235
+Probability-weighted,Stage 1,Stage 1,D,60,2018,25815,4.772892e+08,50923222.59589366
+Probability-weighted,Stage 1,Stage 1,E,36,2015,3,1403.39,0.0
+Probability-weighted,Stage 1,Stage 1,E,36,2016,1152,2.5764585e+06,135563.2071162294
+Probability-weighted,Stage 1,Stage 1,E,36,2017,3094,2.1650784e+07,1875428.2832856695
+Probability-weighted,Stage 1,Stage 1,E,36,2018,6458,5.988265e+07,4810985.909420384
+Probability-weighted,Stage 1,Stage 1,E,60,2014,1332,3.5303e+06,110557.110840673
+Probability-weighted,Stage 1,Stage 1,E,60,2015,4653,3.5146332e+07,2498767.1346865073
+Probability-weighted,Stage 1,Stage 1,E,60,2016,3799,4.6617484e+07,4696347.019599552
+Probability-weighted,Stage 1,Stage 1,E,60,2017,4099,6.5380084e+07,8012300.809888744
+Probability-weighted,Stage 1,Stage 1,E,60,2018,6883,1.2587809e+08,16152084.411552886
+Probability-weighted,Stage 1,Stage 1,F,36,2016,219,393161.25,20413.49587401241
+Probability-weighted,Stage 1,Stage 1,F,36,2017,358,2.5970985e+06,253595.63045149404
+Probability-weighted,Stage 1,Stage 1,F,36,2018,194,1.2765796e+06,127992.49026798256
+Probability-weighted,Stage 1,Stage 1,F,60,2014,330,991871.44,35317.28282884755
+Probability-weighted,Stage 1,Stage 1,F,60,2015,1099,9.012186e+06,725194.5179985075
+Probability-weighted,Stage 1,Stage 1,F,60,2016,1267,1.5972942e+07,1853407.4643765118
+Probability-weighted,Stage 1,Stage 1,F,60,2017,1429,2.3646436e+07,3345687.1103016944
+Probability-weighted,Stage 1,Stage 1,F,60,2018,1832,3.415888e+07,4856805.164373981
+Probability-weighted,Stage 1,Stage 1,G,36,2015,2,1833.5701,0.0
+Probability-weighted,Stage 1,Stage 1,G,36,2016,25,53079.64,2431.602911423499
+Probability-weighted,Stage 1,Stage 1,G,36,2017,156,1.4284436e+06,149599.65560092378
+Probability-weighted,Stage 1,Stage 1,G,36,2018,70,630096.9,64954.28350335589
+Probability-weighted,Stage 1,Stage 1,G,60,2013,1,507.28,0.0
+Probability-weighted,Stage 1,Stage 1,G,60,2014,99,271032.28,9906.340351072207
+Probability-weighted,Stage 1,Stage 1,G,60,2015,167,1.3949885e+06,125534.72939465521
+Probability-weighted,Stage 1,Stage 1,G,60,2016,316,3.9577705e+06,505080.3165086085
+Probability-weighted,Stage 1,Stage 1,G,60,2017,718,1.3070621e+07,2045988.521526389
+Probability-weighted,Stage 1,Stage 1,G,60,2018,343,7.060819e+06,991790.8313734999
+Probability-weighted,Stage 2,Credit score has fallen,A,36,2015,1,1380.39,0.0
+Probability-weighted,Stage 2,Credit score has fallen,A,36,2016,976,1.3744906e+06,30202.208505243514
+Probability-weighted,Stage 2,Credit score has fallen,A,36,2017,1347,7.1158465e+06,401838.15271294944
+Probability-weighted,Stage 2,Credit score has fallen,A,36,2018,1040,1.0117522e+07,871815.4576234701
+Probability-weighted,Stage 2,Credit score has fallen,A,60,2014,13,39993.22,838.4523557435242
+Probability-weighted,Stage 2,Credit score has fallen,A,60,2015,34,223380.44,11441.32740022514
+Probability-weighted,Stage 2,Credit score has fallen,A,60,2016,79,708551.6,58344.811232942586
+Probability-weighted,Stage 2,Credit score has fallen,A,60,2017,38,558532.1,78265.78997739666
+Probability-weighted,Stage 2,Credit score has fallen,A,60,2018,35,774230.0,121132.0368827371
+Probability-weighted,Stage 2,Credit score has fallen,B,36,2015,14,6839.09,0.0
+Probability-weighted,Stage 2,Credit score has fallen,B,36,2016,4427,6.795986e+06,212037.06091238355
+Probability-weighted,Stage 2,Credit score has fallen,B,36,2017,5837,2.690776e+07,1811179.6820079428
+Probability-weighted,Stage 2,Credit score has fallen,B,36,2018,2994,2.54026e+07,2537258.7642505695
+Probability-weighted,Stage 2,Credit score has fallen,B,60,2014,155,392977.97,9207.687905888974
+Probability-weighted,Stage 2,Credit score has fallen,B,60,2015,682,4.0640852e+06,226417.38387817037
+Probability-weighted,Stage 2,Credit score has fallen,B,60,2016,622,6.0303375e+06,568446.4751122982
+Probability-weighted,Stage 2,Credit score has fallen,B,60,2017,612,9.483561e+06,1406973.6808239608
+Probability-weighted,Stage 2,Credit score has fallen,B,60,2018,481,9.691052e+06,1843991.476057862
+Probability-weighted,Stage 2,Credit score has fallen,C,36,2015,7,3033.04,0.22008518466930305
+Probability-weighted,Stage 2,Credit score has fallen,C,36,2016,5040,8.241845e+06,338784.023923908
+Probability-weighted,Stage 2,Credit score has fallen,C,36,2017,7443,3.4405384e+07,2866822.511603643
+Probability-weighted,Stage 2,Credit score has fallen,C,36,2018,4506,3.601594e+07,4227417.964247757
+Probability-weighted,Stage 2,Credit score has fallen,C,60,2014,559,1.163942e+06,31368.463098976226
+Probability-weighted,Stage 2,Credit score has fallen,C,60,2015,1912,1.2011832e+07,827328.5436241577
+Probability-weighted,Stage 2,Credit score has fallen,C,60,2016,2197,2.2030076e+07,2512976.527371776
+Probability-weighted,Stage 2,Credit score has fallen,C,60,2017,3084,4.270226e+07,6970093.230933101
+Probability-weighted,Stage 2,Credit score has fallen,C,60,2018,1447,2.5692156e+07,5323410.187772552
+Probability-weighted,Stage 2,Credit score has fallen,D,36,2015,8,4409.23,0.0
+Probability-weighted,Stage 2,Credit score has fallen,D,36,2016,2138,3.9037552e+06,195725.61123061838
+Probability-weighted,Stage 2,Credit score has fallen,D,36,2017,3233,1.6157603e+07,1571356.772040899
+Probability-weighted,Stage 2,Credit score has fallen,D,36,2018,2908,2.1958632e+07,2845240.90654129
+Probability-weighted,Stage 2,Credit score has fallen,D,60,2014,688,1.4680684e+06,45298.939778503394
+Probability-weighted,Stage 2,Credit score has fallen,D,60,2015,1542,1.0104923e+07,845828.4360822506
+Probability-weighted,Stage 2,Credit score has fallen,D,60,2016,1523,1.6546065e+07,2259460.24425418
+Probability-weighted,Stage 2,Credit score has fallen,D,60,2017,1666,2.3643316e+07,4578551.694622371
+Probability-weighted,Stage 2,Credit score has fallen,D,60,2018,1638,2.746055e+07,6474481.136683086
+Probability-weighted,Stage 2,Credit score has fallen,E,36,2016,536,912983.3,53808.43721831812
+Probability-weighted,Stage 2,Credit score has fallen,E,36,2017,991,5.144535e+06,560736.4028126225
+Probability-weighted,Stage 2,Credit score has fallen,E,36,2018,843,5.1230365e+06,668861.0252914305
+Probability-weighted,Stage 2,Credit score has fallen,E,60,2014,392,981678.0,34701.86477380425
+Probability-weighted,Stage 2,Credit score has fallen,E,60,2015,1281,8.92766e+06,829206.1460569059
+Probability-weighted,Stage 2,Credit score has fallen,E,60,2016,988,1.0885235e+07,1665737.08476956
+Probability-weighted,Stage 2,Credit score has fallen,E,60,2017,760,1.0995878e+07,2390655.28942601
+Probability-weighted,Stage 2,Credit score has fallen,E,60,2018,610,1.0232391e+07,2669784.380079759
+Probability-weighted,Stage 2,Credit score has fallen,F,36,2016,140,183049.19,9820.13320213114
+Probability-weighted,Stage 2,Credit score has fallen,F,36,2017,134,713454.25,81775.99237407869
+Probability-weighted,Stage 2,Credit score has fallen,F,36,2018,35,157655.03,24397.20348969444
+Probability-weighted,Stage 2,Credit score has fallen,F,60,2014,121,333200.7,13087.153089955682
+Probability-weighted,Stage 2,Credit score has fallen,F,60,2015,368,2.9233282e+06,290077.6754172715
+Probability-weighted,Stage 2,Credit score has fallen,F,60,2016,378,4.53215e+06,779763.7382071497
+Probability-weighted,Stage 2,Credit score has fallen,F,60,2017,329,4.88297e+06,1146893.988084336
+Probability-weighted,Stage 2,Credit score has fallen,F,60,2018,215,3.770471e+06,998638.8030226944
+Probability-weighted,Stage 2,Credit score has fallen,G,36,2016,24,21389.3,1402.5249685628335
+Probability-weighted,Stage 2,Credit score has fallen,G,36,2017,52,393026.1,46304.32713605325
+Probability-weighted,Stage 2,Credit score has fallen,G,36,2018,17,78058.75,10825.502535157182
+Probability-weighted,Stage 2,Credit score has fallen,G,60,2014,43,113237.02,4830.56969445464
+Probability-weighted,Stage 2,Credit score has fallen,G,60,2015,71,532053.9,59418.287846496605
+Probability-weighted,Stage 2,Credit score has fallen,G,60,2016,118,1.487769e+06,276879.2067188949
+Probability-weighted,Stage 2,Credit score has fallen,G,60,2017,191,3.0675688e+06,770736.9725140841
+Probability-weighted,Stage 2,Credit score has fallen,G,60,2018,42,716736.44,193203.43342410747
+Probability-weighted,Stage 2,Hardship plan,C,36,2016,1,4263.62,178.1807428022709
+Probability-weighted,Stage 2,Hardship plan,C,36,2018,1,25665.48,3290.339246402678
+Probability-weighted,Stage 2,Hardship plan,C,60,2015,1,9806.05,668.81708896293
+Probability-weighted,Stage 2,Hardship plan,D,36,2017,1,5872.35,717.0937798328321
+Probability-weighted,Stage 2,PD has risen since origination,A,36,2017,24,146769.94,7483.288217624851
+Probability-weighted,Stage 2,PD has risen since origination,A,36,2018,102,1.0071915e+06,58483.33922798236
+Probability-weighted,Stage 2,PD has risen since origination,A,60,2017,1,31329.24,2772.7071326542323
+Probability-weighted,Stage 2,PD has risen since origination,A,60,2018,3,78790.71,6558.020465233947
+Probability-weighted,Stage 2,PD has risen since origination,B,36,2017,8,31845.33,1665.1961944104507
+Probability-weighted,Stage 2,PD has risen since origination,B,36,2018,23,180623.6,9715.178077656483
+Probability-weighted,Stage 2,PD has risen since origination,B,60,2016,2,20199.55,1097.191682085354
+Probability-weighted,Stage 2,PD has risen since origination,B,60,2017,8,126056.35,9515.232931242925
+Probability-weighted,Stage 2,PD has risen since origination,B,60,2018,5,88279.09,8145.473748175973
+Probability-weighted,Stage 2,PD has risen since origination,C,36,2017,1,942.69,52.37884477366549
+Probability-weighted,Stage 2,PD has risen since origination,C,36,2018,2,24724.512,1526.5798697993891
+Probability-weighted,Stage 2,PD has risen since origination,C,60,2017,3,42197.63,3258.165178239514
+Probability-weighted,Stage 2,PD has risen since origination,C,60,2018,1,10798.45,1061.6009897617637
+Probability-weighted,Stage 2,PD has risen since origination,D,60,2018,1,30262.5,2414.7404760319814
+Probability-weighted,Stage 2,PD has risen since origination,E,36,2018,1,703.21,35.787885168438116
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),A,36,2015,2,1893.42,574.0997320823244
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),A,36,2016,288,714814.3,389670.1593133231
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),A,36,2017,548,4.4359145e+06,2468693.542354656
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),A,36,2018,700,9.367133e+06,5386100.838450974
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),A,60,2014,2,6105.4,3247.4261962622936
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),A,60,2015,18,126404.38,71786.34762329528
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),A,60,2016,28,316103.6,190011.10207880623
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),A,60,2017,19,314388.12,189792.50735436068
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),A,60,2018,51,1.0849929e+06,659935.5751070115
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),B,36,2015,15,14676.71,5877.506470717352
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),B,36,2016,1002,2.6400345e+06,1426142.730045451
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),B,36,2017,1586,1.1359336e+07,6320471.446364882
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),B,36,2018,1366,1.7061962e+07,10114744.417091902
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),B,60,2013,1,803.55,245.96681584966197
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),B,60,2014,34,132425.61,76146.03105742633
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),B,60,2015,205,1.4541698e+06,781289.4459003733
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),B,60,2016,218,2.4915392e+06,1356344.1248632164
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),B,60,2017,341,6.052679e+06,3423936.5679666926
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),B,60,2018,483,1.1059172e+07,6529663.466876294
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),C,36,2015,9,5882.0,2739.606908089183
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),C,36,2016,1116,3.443082e+06,1803974.6302017714
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),C,36,2017,1985,1.4480531e+07,8053249.875504982
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),C,36,2018,1703,2.0102924e+07,11602522.7014252
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),C,60,2013,2,564.72003,178.09964815509701
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),C,60,2014,119,332280.0,175813.00233619497
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),C,60,2015,510,3.9046198e+06,2063586.6524415552
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),C,60,2016,650,7.3374365e+06,4015494.5240342403
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),C,60,2017,1367,2.3195286e+07,13034491.276848618
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),C,60,2018,1044,2.2009474e+07,12726491.367174163
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),D,36,2015,9,7960.88,2578.5771062235967
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),D,36,2016,584,2.0619516e+06,1087847.6320759153
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),D,36,2017,1002,8.275184e+06,4472623.7836890295
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),D,36,2018,1168,1.3805167e+07,8036753.495659042
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),D,60,2014,148,443482.25,220544.26085455803
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),D,60,2015,401,3.1669672e+06,1671633.2291779737
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),D,60,2016,480,6.0606325e+06,3178001.255519335
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),D,60,2017,746,1.2654592e+07,6978939.768075699
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),D,60,2018,951,1.8597298e+07,10921420.337527107
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),E,36,2015,3,1669.78,664.061304112945
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),E,36,2016,158,591261.9,292105.5257455389
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),E,36,2017,306,2.771062e+06,1511414.7019332526
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),E,36,2018,344,3.4662308e+06,2111642.9167270637
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),E,60,2014,112,406867.12,179674.34595394248
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),E,60,2015,333,2.8973738e+06,1449288.1019730764
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),E,60,2016,369,5.099937e+06,2776335.365659651
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),E,60,2017,396,6.9639395e+06,3823463.3898799205
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),E,60,2018,416,7.8621965e+06,4640442.345645864
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),F,36,2015,2,411.93,257.6018198327511
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),F,36,2016,30,94432.95,46517.299376214454
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),F,36,2017,52,617777.9,328903.36709848756
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),F,36,2018,18,186570.83,109153.7812216916
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),F,60,2014,39,140195.14,60957.257513922974
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),F,60,2015,100,921110.94,475777.4199113773
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),F,60,2016,158,2.4685938e+06,1246579.0374354369
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),F,60,2017,194,3.5394518e+06,1971919.375103729
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),F,60,2018,143,2.871343e+06,1690595.0460747404
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),G,36,2015,1,924.28,569.5365928496988
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),G,36,2016,8,27634.59,13666.751113992003
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),G,36,2017,31,402114.94,215602.42626940238
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),G,36,2018,7,84969.31,43322.358334618635
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),G,60,2014,13,40716.6,19311.733801193655
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),G,60,2015,19,183368.22,88405.43141123178
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),G,60,2016,39,553056.9,250322.63131294062
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),G,60,2017,110,2.093167e+06,1133602.4466306458
+Probability-weighted,Stage 2,Payment missed (1 to 89 days),G,60,2018,29,657627.56,391244.8267711664
+Probability-weighted,Stage 3,Stage 3,A,36,2015,5,4732.87,4392.146007838726
+Probability-weighted,Stage 3,Stage 3,A,36,2016,132,384435.62,356944.59644915786
+Probability-weighted,Stage 3,Stage 3,A,36,2017,228,1.9588344e+06,1818599.5928988906
+Probability-weighted,Stage 3,Stage 3,A,36,2018,217,3.1058965e+06,2883201.6279546544
+Probability-weighted,Stage 3,Stage 3,A,60,2014,1,4269.61,3995.894875919506
+Probability-weighted,Stage 3,Stage 3,A,60,2015,6,42886.1,40074.35667176188
+Probability-weighted,Stage 3,Stage 3,A,60,2016,14,152028.19,142041.39752705453
+Probability-weighted,Stage 3,Stage 3,A,60,2017,10,213101.31,199138.17978774908
+Probability-weighted,Stage 3,Stage 3,A,60,2018,12,276935.2,258432.74544219463
+Probability-weighted,Stage 3,Stage 3,B,36,2015,13,5348.61,4994.603128302411
+Probability-weighted,Stage 3,Stage 3,B,36,2016,444,1.3948742e+06,1305608.5030355705
+Probability-weighted,Stage 3,Stage 3,B,36,2017,764,5.5377685e+06,5186103.013734459
+Probability-weighted,Stage 3,Stage 3,B,36,2018,529,6.81357e+06,6383396.6004217975
+Probability-weighted,Stage 3,Stage 3,B,60,2014,10,36346.4,34259.90015921294
+Probability-weighted,Stage 3,Stage 3,B,60,2015,87,679404.94,638685.4798153471
+Probability-weighted,Stage 3,Stage 3,B,60,2016,93,1.0986049e+06,1033221.3861430428
+Probability-weighted,Stage 3,Stage 3,B,60,2017,147,2.597131e+06,2444426.204598118
+Probability-weighted,Stage 3,Stage 3,B,60,2018,181,4.345576e+06,4094956.807308219
+Probability-weighted,Stage 3,Stage 3,C,36,2015,9,5014.64,4723.282404592605
+Probability-weighted,Stage 3,Stage 3,C,36,2016,434,1.4220269e+06,1341913.9096901324
+Probability-weighted,Stage 3,Stage 3,C,36,2017,846,6.158537e+06,5817594.153376974
+Probability-weighted,Stage 3,Stage 3,C,36,2018,659,8.144447e+06,7702410.467314804
+Probability-weighted,Stage 3,Stage 3,C,60,2014,34,116715.24,110782.4595066845
+Probability-weighted,Stage 3,Stage 3,C,60,2015,210,1.6676791e+06,1580427.9280725196
+Probability-weighted,Stage 3,Stage 3,C,60,2016,293,3.5008515e+06,3322740.0914824517
+Probability-weighted,Stage 3,Stage 3,C,60,2017,584,9.575743e+06,9101493.780555258
+Probability-weighted,Stage 3,Stage 3,C,60,2018,412,8.883794e+06,8445482.69347467
+Probability-weighted,Stage 3,Stage 3,D,36,2015,2,697.55,662.7776612662483
+Probability-weighted,Stage 3,Stage 3,D,36,2016,180,613338.1,585548.2089698527
+Probability-weighted,Stage 3,Stage 3,D,36,2017,407,3.3205148e+06,3172519.1746489643
+Probability-weighted,Stage 3,Stage 3,D,36,2018,472,5.384813e+06,5155085.390243265
+Probability-weighted,Stage 3,Stage 3,D,60,2014,51,193268.75,184805.85077057086
+Probability-weighted,Stage 3,Stage 3,D,60,2015,127,1.04366106e+06,997030.7878093383
+Probability-weighted,Stage 3,Stage 3,D,60,2016,183,2.2528855e+06,2162950.9309650837
+Probability-weighted,Stage 3,Stage 3,D,60,2017,302,5.2305945e+06,5025430.383633832
+Probability-weighted,Stage 3,Stage 3,D,60,2018,407,8.037635e+06,7734727.07745696
+Probability-weighted,Stage 3,Stage 3,E,36,2015,1,1431.69,1368.2998850850472
+Probability-weighted,Stage 3,Stage 3,E,36,2016,61,179246.34,173037.53695180576
+Probability-weighted,Stage 3,Stage 3,E,36,2017,127,1.216842e+06,1178687.5272966013
+Probability-weighted,Stage 3,Stage 3,E,36,2018,145,1.5104288e+06,1464461.3415380768
+Probability-weighted,Stage 3,Stage 3,E,60,2014,27,103335.22,99586.51875763597
+Probability-weighted,Stage 3,Stage 3,E,60,2015,110,1.0041731e+06,965200.9366658786
+Probability-weighted,Stage 3,Stage 3,E,60,2016,139,1.8571385e+06,1802614.9603816392
+Probability-weighted,Stage 3,Stage 3,E,60,2017,146,2.3635602e+06,2304969.497497064
+Probability-weighted,Stage 3,Stage 3,E,60,2018,175,3.261771e+06,3185300.27969744
+Probability-weighted,Stage 3,Stage 3,F,36,2016,14,57979.38,56596.51785152094
+Probability-weighted,Stage 3,Stage 3,F,36,2017,15,115806.1,113760.8967865708
+Probability-weighted,Stage 3,Stage 3,F,36,2018,6,21424.57,21026.564561613304
+Probability-weighted,Stage 3,Stage 3,F,60,2013,1,286.36,278.8644753687832
+Probability-weighted,Stage 3,Stage 3,F,60,2014,6,32371.76,31498.583797744748
+Probability-weighted,Stage 3,Stage 3,F,60,2015,32,350617.3,340765.7854397452
+Probability-weighted,Stage 3,Stage 3,F,60,2016,54,745395.1,729380.676021699
+Probability-weighted,Stage 3,Stage 3,F,60,2017,76,1.2611839e+06,1244644.3608042162
+Probability-weighted,Stage 3,Stage 3,F,60,2018,63,1.2143026e+06,1197241.188038196
+Probability-weighted,Stage 3,Stage 3,G,36,2016,3,13134.25,12893.718411134214
+Probability-weighted,Stage 3,Stage 3,G,36,2017,12,180371.8,177504.67989087792
+Probability-weighted,Stage 3,Stage 3,G,36,2018,4,29808.309,29325.34660964717
+Probability-weighted,Stage 3,Stage 3,G,60,2014,3,6296.57,6151.978105147831
+Probability-weighted,Stage 3,Stage 3,G,60,2015,11,135912.8,133286.97678596224
+Probability-weighted,Stage 3,Stage 3,G,60,2016,16,195211.86,192474.4829361945
+Probability-weighted,Stage 3,Stage 3,G,60,2017,54,969455.75,958924.633622781
+Probability-weighted,Stage 3,Stage 3,G,60,2018,15,309098.9,305677.4985172168
+Severely adverse,Stage 1,Stage 1,A,36,2015,5,2305.44,0.0
+Severely adverse,Stage 1,Stage 1,A,36,2016,17552,3.2986664e+07,655555.7256165759
+Severely adverse,Stage 1,Stage 1,A,36,2017,47598,3.2230605e+08,14587531.923332138
+Severely adverse,Stage 1,Stage 1,A,36,2018,108362,1.2927827e+09,68706386.64456367
+Severely adverse,Stage 1,Stage 1,A,60,2014,213,579150.56,11910.117033518623
+Severely adverse,Stage 1,Stage 1,A,60,2015,1368,8.3784445e+06,355554.1909255064
+Severely adverse,Stage 1,Stage 1,A,60,2016,2189,2.0985462e+07,1202817.4109843464
+Severely adverse,Stage 1,Stage 1,A,60,2017,1858,3.0180014e+07,2089925.2684839575
+Severely adverse,Stage 1,Stage 1,A,60,2018,11528,2.4978822e+08,14945059.082220778
+Severely adverse,Stage 1,Stage 1,B,36,2015,8,3063.6301,0.666166341529643
+Severely adverse,Stage 1,Stage 1,B,36,2016,27749,5.5746376e+07,1856005.887800799
+Severely adverse,Stage 1,Stage 1,B,36,2017,59485,3.508952e+08,23527685.934310712
+Severely adverse,Stage 1,Stage 1,B,36,2018,82094,8.72104e+08,68964374.2306839
+Severely adverse,Stage 1,Stage 1,B,60,2014,1781,5.0342165e+06,129864.34067583451
+Severely adverse,Stage 1,Stage 1,B,60,2015,9612,6.2945804e+07,3342286.729649752
+Severely adverse,Stage 1,Stage 1,B,60,2016,10166,1.09897736e+08,7946098.743755507
+Severely adverse,Stage 1,Stage 1,B,60,2017,17030,2.8042253e+08,25077727.088518884
+Severely adverse,Stage 1,Stage 1,B,60,2018,37666,7.749395e+08,69527563.34056777
+Severely adverse,Stage 1,Stage 1,C,36,2015,8,3705.3398,25.40291211959512
+Severely adverse,Stage 1,Stage 1,C,36,2016,18634,4.033412e+07,1871324.731726347
+Severely adverse,Stage 1,Stage 1,C,36,2017,40174,2.387072e+08,21212061.791157443
+Severely adverse,Stage 1,Stage 1,C,36,2018,59726,6.070598e+08,61259916.943727784
+Severely adverse,Stage 1,Stage 1,C,60,2014,3276,7.837952e+06,232439.157526144
+Severely adverse,Stage 1,Stage 1,C,60,2015,13203,9.0414584e+07,6435731.687512071
+Severely adverse,Stage 1,Stage 1,C,60,2016,16465,1.8084205e+08,17494044.862447236
+Severely adverse,Stage 1,Stage 1,C,60,2017,34477,5.3556243e+08,62355798.60035126
+Severely adverse,Stage 1,Stage 1,C,60,2018,42384,8.298492e+08,101239556.00820804
+Severely adverse,Stage 1,Stage 1,D,36,2015,7,4881.55,4.270893003648405
+Severely adverse,Stage 1,Stage 1,D,36,2016,5940,1.519307e+07,921326.0754768159
+Severely adverse,Stage 1,Stage 1,D,36,2017,13227,8.74704e+07,9483402.808656469
+Severely adverse,Stage 1,Stage 1,D,36,2018,25869,2.5556002e+08,29788870.339413356
+Severely adverse,Stage 1,Stage 1,D,60,2013,3,2671.9001,0.0
+Severely adverse,Stage 1,Stage 1,D,60,2014,2745,6.4917745e+06,223334.80499224307
+Severely adverse,Stage 1,Stage 1,D,60,2015,7044,5.097389e+07,4583898.472436797
+Severely adverse,Stage 1,Stage 1,D,60,2016,7161,8.379206e+07,10353468.369874464
+Severely adverse,Stage 1,Stage 1,D,60,2017,11438,1.7945326e+08,27195935.49830766
+Severely adverse,Stage 1,Stage 1,D,60,2018,25815,4.772892e+08,75607871.78471345
+Severely adverse,Stage 1,Stage 1,E,36,2015,3,1403.39,0.0
+Severely adverse,Stage 1,Stage 1,E,36,2016,1152,2.5764585e+06,178968.04655727855
+Severely adverse,Stage 1,Stage 1,E,36,2017,3094,2.1650784e+07,2672677.7586245663
+Severely adverse,Stage 1,Stage 1,E,36,2018,6458,5.988265e+07,7156205.611681361
+Severely adverse,Stage 1,Stage 1,E,60,2014,1332,3.5303e+06,147324.80375428876
+Severely adverse,Stage 1,Stage 1,E,60,2015,4653,3.5146332e+07,3590868.9818149824
+Severely adverse,Stage 1,Stage 1,E,60,2016,3799,4.6617484e+07,6809213.686917539
+Severely adverse,Stage 1,Stage 1,E,60,2017,4099,6.5380084e+07,11660276.45157842
+Severely adverse,Stage 1,Stage 1,E,60,2018,6883,1.2587809e+08,23726717.23049216
+Severely adverse,Stage 1,Stage 1,F,36,2016,219,393161.25,26493.325797667818
+Severely adverse,Stage 1,Stage 1,F,36,2017,358,2.5970985e+06,359253.6332764084
+Severely adverse,Stage 1,Stage 1,F,36,2018,194,1.2765796e+06,187997.26927898097
+Severely adverse,Stage 1,Stage 1,F,60,2014,330,991871.44,47124.568185355856
+Severely adverse,Stage 1,Stage 1,F,60,2015,1099,9.012186e+06,1037234.9217720429
+Severely adverse,Stage 1,Stage 1,F,60,2016,1267,1.5972942e+07,2669759.883101905
+Severely adverse,Stage 1,Stage 1,F,60,2017,1429,2.3646436e+07,4825415.493666272
+Severely adverse,Stage 1,Stage 1,F,60,2018,1832,3.415888e+07,7064854.926534818
+Severely adverse,Stage 1,Stage 1,G,36,2015,2,1833.5701,0.0
+Severely adverse,Stage 1,Stage 1,G,36,2016,25,53079.64,3195.255948275807
+Severely adverse,Stage 1,Stage 1,G,36,2017,156,1.4284436e+06,211770.33092182115
+Severely adverse,Stage 1,Stage 1,G,36,2018,70,630096.9,95586.7188241588
+Severely adverse,Stage 1,Stage 1,G,60,2013,1,507.28,0.0
+Severely adverse,Stage 1,Stage 1,G,60,2014,99,271032.28,13070.17789144342
+Severely adverse,Stage 1,Stage 1,G,60,2015,167,1.3949885e+06,178486.48704342183
+Severely adverse,Stage 1,Stage 1,G,60,2016,316,3.9577705e+06,724878.4053605255
+Severely adverse,Stage 1,Stage 1,G,60,2017,718,1.3070621e+07,2935191.555123642
+Severely adverse,Stage 1,Stage 1,G,60,2018,343,7.060819e+06,1442210.6860559485
+Severely adverse,Stage 2,Credit score has fallen,A,36,2015,1,1380.39,0.0
+Severely adverse,Stage 2,Credit score has fallen,A,36,2016,976,1.3744906e+06,40102.645190267845
+Severely adverse,Stage 2,Credit score has fallen,A,36,2017,1347,7.1158465e+06,606643.1603780066
+Severely adverse,Stage 2,Credit score has fallen,A,36,2018,1040,1.0117522e+07,1382001.5671239842
+Severely adverse,Stage 2,Credit score has fallen,A,60,2014,13,39993.22,1151.9678353682878
+Severely adverse,Stage 2,Credit score has fallen,A,60,2015,34,223380.44,17325.8771265641
+Severely adverse,Stage 2,Credit score has fallen,A,60,2016,79,708551.6,91611.4946315668
+Severely adverse,Stage 2,Credit score has fallen,A,60,2017,38,558532.1,122115.06153984748
+Severely adverse,Stage 2,Credit score has fallen,A,60,2018,35,774230.0,185825.75373181567
+Severely adverse,Stage 2,Credit score has fallen,B,36,2015,14,6839.09,0.0
+Severely adverse,Stage 2,Credit score has fallen,B,36,2016,4427,6.795986e+06,281227.13917548716
+Severely adverse,Stage 2,Credit score has fallen,B,36,2017,5837,2.690776e+07,2704576.607670018
+Severely adverse,Stage 2,Credit score has fallen,B,36,2018,2994,2.54026e+07,3960816.5676478306
+Severely adverse,Stage 2,Credit score has fallen,B,60,2014,155,392977.97,12471.381501669222
+Severely adverse,Stage 2,Credit score has fallen,B,60,2015,682,4.0640852e+06,340553.82397161494
+Severely adverse,Stage 2,Credit score has fallen,B,60,2016,622,6.0303375e+06,885223.8732040987
+Severely adverse,Stage 2,Credit score has fallen,B,60,2017,612,9.483561e+06,2172206.969020749
+Severely adverse,Stage 2,Credit score has fallen,B,60,2018,481,9.691052e+06,2772632.307366472
+Severely adverse,Stage 2,Credit score has fallen,C,36,2015,7,3033.04,0.25592705139897337
+Severely adverse,Stage 2,Credit score has fallen,C,36,2016,5040,8.241845e+06,450345.0870325364
+Severely adverse,Stage 2,Credit score has fallen,C,36,2017,7443,3.4405384e+07,4232726.9241470955
+Severely adverse,Stage 2,Credit score has fallen,C,36,2018,4506,3.601594e+07,6528943.811381161
+Severely adverse,Stage 2,Credit score has fallen,C,60,2014,559,1.163942e+06,42190.46222406763
+Severely adverse,Stage 2,Credit score has fallen,C,60,2015,1912,1.2011832e+07,1238687.589173583
+Severely adverse,Stage 2,Credit score has fallen,C,60,2016,2197,2.2030076e+07,3877942.908033976
+Severely adverse,Stage 2,Credit score has fallen,C,60,2017,3084,4.270226e+07,10636590.92403556
+Severely adverse,Stage 2,Credit score has fallen,C,60,2018,1447,2.5692156e+07,7917103.813495398
+Severely adverse,Stage 2,Credit score has fallen,D,36,2015,8,4409.23,0.0
+Severely adverse,Stage 2,Credit score has fallen,D,36,2016,2138,3.9037552e+06,259417.7345984908
+Severely adverse,Stage 2,Credit score has fallen,D,36,2017,3233,1.6157603e+07,2304820.487773409
+Severely adverse,Stage 2,Credit score has fallen,D,36,2018,2908,2.1958632e+07,4350345.710147368
+Severely adverse,Stage 2,Credit score has fallen,D,60,2014,688,1.4680684e+06,60396.664644393946
+Severely adverse,Stage 2,Credit score has fallen,D,60,2015,1542,1.0104923e+07,1255063.0332148937
+Severely adverse,Stage 2,Credit score has fallen,D,60,2016,1523,1.6546065e+07,3433113.952413182
+Severely adverse,Stage 2,Credit score has fallen,D,60,2017,1666,2.3643316e+07,6856401.234158461
+Severely adverse,Stage 2,Credit score has fallen,D,60,2018,1638,2.746055e+07,9459367.77314773
+Severely adverse,Stage 2,Credit score has fallen,E,36,2016,536,912983.3,71207.16010456541
+Severely adverse,Stage 2,Credit score has fallen,E,36,2017,991,5.144535e+06,814433.823933106
+Severely adverse,Stage 2,Credit score has fallen,E,36,2018,843,5.1230365e+06,1024457.6877439063
+Severely adverse,Stage 2,Credit score has fallen,E,60,2014,392,981678.0,46264.964671857066
+Severely adverse,Stage 2,Credit score has fallen,E,60,2015,1281,8.92766e+06,1222381.2840760348
+Severely adverse,Stage 2,Credit score has fallen,E,60,2016,988,1.0885235e+07,2498707.019319431
+Severely adverse,Stage 2,Credit score has fallen,E,60,2017,760,1.0995878e+07,3517566.352245836
+Severely adverse,Stage 2,Credit score has fallen,E,60,2018,610,1.0232391e+07,3835090.8692713017
+Severely adverse,Stage 2,Credit score has fallen,F,36,2016,140,183049.19,12743.098368219215
+Severely adverse,Stage 2,Credit score has fallen,F,36,2017,134,713454.25,117511.87254208766
+Severely adverse,Stage 2,Credit score has fallen,F,36,2018,35,157655.03,36479.24488151587
+Severely adverse,Stage 2,Credit score has fallen,F,60,2014,121,333200.7,17432.86226778357
+Severely adverse,Stage 2,Credit score has fallen,F,60,2015,368,2.9233282e+06,425101.5533881674
+Severely adverse,Stage 2,Credit score has fallen,F,60,2016,378,4.53215e+06,1157054.597905523
+Severely adverse,Stage 2,Credit score has fallen,F,60,2017,329,4.88297e+06,1668682.0804811053
+Severely adverse,Stage 2,Credit score has fallen,F,60,2018,215,3.770471e+06,1429579.877409122
+Severely adverse,Stage 2,Credit score has fallen,G,36,2016,24,21389.3,1842.304167463737
+Severely adverse,Stage 2,Credit score has fallen,G,36,2017,52,393026.1,66848.80426934441
+Severely adverse,Stage 2,Credit score has fallen,G,36,2018,17,78058.75,16502.4886999546
+Severely adverse,Stage 2,Credit score has fallen,G,60,2014,43,113237.02,6398.6742992524805
+Severely adverse,Stage 2,Credit score has fallen,G,60,2015,71,532053.9,86308.8218432976
+Severely adverse,Stage 2,Credit score has fallen,G,60,2016,118,1.487769e+06,406858.6117390188
+Severely adverse,Stage 2,Credit score has fallen,G,60,2017,191,3.0675688e+06,1110540.6325378984
+Severely adverse,Stage 2,Credit score has fallen,G,60,2018,42,716736.44,275638.3168494567
+Severely adverse,Stage 2,Hardship plan,C,36,2016,1,4263.62,230.49020590032137
+Severely adverse,Stage 2,Hardship plan,C,36,2018,1,25665.48,5050.623443847705
+Severely adverse,Stage 2,Hardship plan,C,60,2015,1,9806.05,1036.5975513043668
+Severely adverse,Stage 2,Hardship plan,D,36,2017,1,5872.35,1031.1464186064907
+Severely adverse,Stage 2,PD has risen since origination,A,36,2017,24,146769.94,11729.77117261417
+Severely adverse,Stage 2,PD has risen since origination,A,36,2018,102,1.0071915e+06,95397.6852577032
+Severely adverse,Stage 2,PD has risen since origination,A,60,2017,1,31329.24,4497.235053755264
+Severely adverse,Stage 2,PD has risen since origination,A,60,2018,3,78790.71,10625.10206930706
+Severely adverse,Stage 2,PD has risen since origination,B,36,2017,8,31845.33,2574.645968525267
+Severely adverse,Stage 2,PD has risen since origination,B,36,2018,23,180623.6,15879.23502482185
+Severely adverse,Stage 2,PD has risen since origination,B,60,2016,2,20199.55,1784.4197939788835
+Severely adverse,Stage 2,PD has risen since origination,B,60,2017,8,126056.35,15515.693734582183
+Severely adverse,Stage 2,PD has risen since origination,B,60,2018,5,88279.09,13137.066866827921
+Severely adverse,Stage 2,PD has risen since origination,C,36,2017,1,942.69,82.44701998956921
+Severely adverse,Stage 2,PD has risen since origination,C,36,2018,2,24724.512,2479.4425006113524
+Severely adverse,Stage 2,PD has risen since origination,C,60,2017,3,42197.63,5260.059425486479
+Severely adverse,Stage 2,PD has risen since origination,C,60,2018,1,10798.45,1703.4256479084888
+Severely adverse,Stage 2,PD has risen since origination,D,60,2018,1,30262.5,3917.1042049013063
+Severely adverse,Stage 2,PD has risen since origination,E,36,2018,1,703.21,58.26649194237436
+Severely adverse,Stage 2,Payment missed (1 to 89 days),A,36,2015,2,1893.42,574.0997320823244
+Severely adverse,Stage 2,Payment missed (1 to 89 days),A,36,2016,288,714814.3,389670.1593133231
+Severely adverse,Stage 2,Payment missed (1 to 89 days),A,36,2017,548,4.4359145e+06,2468693.542354656
+Severely adverse,Stage 2,Payment missed (1 to 89 days),A,36,2018,700,9.367133e+06,5386100.838450974
+Severely adverse,Stage 2,Payment missed (1 to 89 days),A,60,2014,2,6105.4,3247.4261962622936
+Severely adverse,Stage 2,Payment missed (1 to 89 days),A,60,2015,18,126404.38,71786.34762329528
+Severely adverse,Stage 2,Payment missed (1 to 89 days),A,60,2016,28,316103.6,190011.10207880623
+Severely adverse,Stage 2,Payment missed (1 to 89 days),A,60,2017,19,314388.12,189792.50735436068
+Severely adverse,Stage 2,Payment missed (1 to 89 days),A,60,2018,51,1.0849929e+06,659935.5751070115
+Severely adverse,Stage 2,Payment missed (1 to 89 days),B,36,2015,15,14676.71,5877.506470717352
+Severely adverse,Stage 2,Payment missed (1 to 89 days),B,36,2016,1002,2.6400345e+06,1426142.730045451
+Severely adverse,Stage 2,Payment missed (1 to 89 days),B,36,2017,1586,1.1359336e+07,6320471.446364882
+Severely adverse,Stage 2,Payment missed (1 to 89 days),B,36,2018,1366,1.7061962e+07,10114744.417091902
+Severely adverse,Stage 2,Payment missed (1 to 89 days),B,60,2013,1,803.55,245.96681584966197
+Severely adverse,Stage 2,Payment missed (1 to 89 days),B,60,2014,34,132425.61,76146.03105742633
+Severely adverse,Stage 2,Payment missed (1 to 89 days),B,60,2015,205,1.4541698e+06,781289.4459003733
+Severely adverse,Stage 2,Payment missed (1 to 89 days),B,60,2016,218,2.4915392e+06,1356344.1248632167
+Severely adverse,Stage 2,Payment missed (1 to 89 days),B,60,2017,341,6.052679e+06,3423936.5679666926
+Severely adverse,Stage 2,Payment missed (1 to 89 days),B,60,2018,483,1.1059172e+07,6529663.466876295
+Severely adverse,Stage 2,Payment missed (1 to 89 days),C,36,2015,9,5882.0,2739.6069080891834
+Severely adverse,Stage 2,Payment missed (1 to 89 days),C,36,2016,1116,3.443082e+06,1803974.6302017714
+Severely adverse,Stage 2,Payment missed (1 to 89 days),C,36,2017,1985,1.4480531e+07,8053249.875504982
+Severely adverse,Stage 2,Payment missed (1 to 89 days),C,36,2018,1703,2.0102924e+07,11602522.7014252
+Severely adverse,Stage 2,Payment missed (1 to 89 days),C,60,2013,2,564.72003,178.09964815509701
+Severely adverse,Stage 2,Payment missed (1 to 89 days),C,60,2014,119,332280.0,175813.002336195
+Severely adverse,Stage 2,Payment missed (1 to 89 days),C,60,2015,510,3.9046198e+06,2063586.6524415554
+Severely adverse,Stage 2,Payment missed (1 to 89 days),C,60,2016,650,7.3374365e+06,4015494.5240342407
+Severely adverse,Stage 2,Payment missed (1 to 89 days),C,60,2017,1367,2.3195286e+07,13034491.276848618
+Severely adverse,Stage 2,Payment missed (1 to 89 days),C,60,2018,1044,2.2009474e+07,12726491.367174163
+Severely adverse,Stage 2,Payment missed (1 to 89 days),D,36,2015,9,7960.88,2578.577106223597
+Severely adverse,Stage 2,Payment missed (1 to 89 days),D,36,2016,584,2.0619516e+06,1087847.6320759153
+Severely adverse,Stage 2,Payment missed (1 to 89 days),D,36,2017,1002,8.275184e+06,4472623.7836890295
+Severely adverse,Stage 2,Payment missed (1 to 89 days),D,36,2018,1168,1.3805167e+07,8036753.495659042
+Severely adverse,Stage 2,Payment missed (1 to 89 days),D,60,2014,148,443482.25,220544.26085455803
+Severely adverse,Stage 2,Payment missed (1 to 89 days),D,60,2015,401,3.1669672e+06,1671633.2291779737
+Severely adverse,Stage 2,Payment missed (1 to 89 days),D,60,2016,480,6.0606325e+06,3178001.255519335
+Severely adverse,Stage 2,Payment missed (1 to 89 days),D,60,2017,746,1.2654592e+07,6978939.7680757
+Severely adverse,Stage 2,Payment missed (1 to 89 days),D,60,2018,951,1.8597298e+07,10921420.33752711
+Severely adverse,Stage 2,Payment missed (1 to 89 days),E,36,2015,3,1669.78,664.061304112945
+Severely adverse,Stage 2,Payment missed (1 to 89 days),E,36,2016,158,591261.9,292105.5257455389
+Severely adverse,Stage 2,Payment missed (1 to 89 days),E,36,2017,306,2.771062e+06,1511414.7019332526
+Severely adverse,Stage 2,Payment missed (1 to 89 days),E,36,2018,344,3.4662308e+06,2111642.9167270637
+Severely adverse,Stage 2,Payment missed (1 to 89 days),E,60,2014,112,406867.12,179674.34595394248
+Severely adverse,Stage 2,Payment missed (1 to 89 days),E,60,2015,333,2.8973738e+06,1449288.1019730764
+Severely adverse,Stage 2,Payment missed (1 to 89 days),E,60,2016,369,5.099937e+06,2776335.365659651
+Severely adverse,Stage 2,Payment missed (1 to 89 days),E,60,2017,396,6.9639395e+06,3823463.3898799205
+Severely adverse,Stage 2,Payment missed (1 to 89 days),E,60,2018,416,7.8621965e+06,4640442.345645864
+Severely adverse,Stage 2,Payment missed (1 to 89 days),F,36,2015,2,411.93,257.6018198327511
+Severely adverse,Stage 2,Payment missed (1 to 89 days),F,36,2016,30,94432.95,46517.299376214454
+Severely adverse,Stage 2,Payment missed (1 to 89 days),F,36,2017,52,617777.9,328903.36709848756
+Severely adverse,Stage 2,Payment missed (1 to 89 days),F,36,2018,18,186570.83,109153.7812216916
+Severely adverse,Stage 2,Payment missed (1 to 89 days),F,60,2014,39,140195.14,60957.257513922974
+Severely adverse,Stage 2,Payment missed (1 to 89 days),F,60,2015,100,921110.94,475777.41991137736
+Severely adverse,Stage 2,Payment missed (1 to 89 days),F,60,2016,158,2.4685938e+06,1246579.0374354369
+Severely adverse,Stage 2,Payment missed (1 to 89 days),F,60,2017,194,3.5394518e+06,1971919.375103729
+Severely adverse,Stage 2,Payment missed (1 to 89 days),F,60,2018,143,2.871343e+06,1690595.0460747404
+Severely adverse,Stage 2,Payment missed (1 to 89 days),G,36,2015,1,924.28,569.5365928496988
+Severely adverse,Stage 2,Payment missed (1 to 89 days),G,36,2016,8,27634.59,13666.751113992003
+Severely adverse,Stage 2,Payment missed (1 to 89 days),G,36,2017,31,402114.94,215602.42626940238
+Severely adverse,Stage 2,Payment missed (1 to 89 days),G,36,2018,7,84969.31,43322.358334618635
+Severely adverse,Stage 2,Payment missed (1 to 89 days),G,60,2014,13,40716.6,19311.733801193655
+Severely adverse,Stage 2,Payment missed (1 to 89 days),G,60,2015,19,183368.22,88405.43141123178
+Severely adverse,Stage 2,Payment missed (1 to 89 days),G,60,2016,39,553056.9,250322.63131294062
+Severely adverse,Stage 2,Payment missed (1 to 89 days),G,60,2017,110,2.093167e+06,1133602.4466306458
+Severely adverse,Stage 2,Payment missed (1 to 89 days),G,60,2018,29,657627.56,391244.8267711664
+Severely adverse,Stage 3,Stage 3,A,36,2015,5,4732.87,4392.146007838726
+Severely adverse,Stage 3,Stage 3,A,36,2016,132,384435.62,356944.59644915786
+Severely adverse,Stage 3,Stage 3,A,36,2017,228,1.9588344e+06,1818599.5928988906
+Severely adverse,Stage 3,Stage 3,A,36,2018,217,3.1058965e+06,2883201.6279546544
+Severely adverse,Stage 3,Stage 3,A,60,2014,1,4269.61,3995.894875919506
+Severely adverse,Stage 3,Stage 3,A,60,2015,6,42886.1,40074.35667176188
+Severely adverse,Stage 3,Stage 3,A,60,2016,14,152028.19,142041.39752705453
+Severely adverse,Stage 3,Stage 3,A,60,2017,10,213101.31,199138.1797877491
+Severely adverse,Stage 3,Stage 3,A,60,2018,12,276935.2,258432.74544219466
+Severely adverse,Stage 3,Stage 3,B,36,2015,13,5348.61,4994.603128302412
+Severely adverse,Stage 3,Stage 3,B,36,2016,444,1.3948742e+06,1305608.5030355705
+Severely adverse,Stage 3,Stage 3,B,36,2017,764,5.5377685e+06,5186103.013734459
+Severely adverse,Stage 3,Stage 3,B,36,2018,529,6.81357e+06,6383396.6004217975
+Severely adverse,Stage 3,Stage 3,B,60,2014,10,36346.4,34259.90015921294
+Severely adverse,Stage 3,Stage 3,B,60,2015,87,679404.94,638685.4798153471
+Severely adverse,Stage 3,Stage 3,B,60,2016,93,1.0986049e+06,1033221.3861430428
+Severely adverse,Stage 3,Stage 3,B,60,2017,147,2.597131e+06,2444426.204598118
+Severely adverse,Stage 3,Stage 3,B,60,2018,181,4.345576e+06,4094956.8073082194
+Severely adverse,Stage 3,Stage 3,C,36,2015,9,5014.64,4723.282404592605
+Severely adverse,Stage 3,Stage 3,C,36,2016,434,1.4220269e+06,1341913.9096901324
+Severely adverse,Stage 3,Stage 3,C,36,2017,846,6.158537e+06,5817594.153376974
+Severely adverse,Stage 3,Stage 3,C,36,2018,659,8.144447e+06,7702410.467314804
+Severely adverse,Stage 3,Stage 3,C,60,2014,34,116715.24,110782.4595066845
+Severely adverse,Stage 3,Stage 3,C,60,2015,210,1.6676791e+06,1580427.9280725196
+Severely adverse,Stage 3,Stage 3,C,60,2016,293,3.5008515e+06,3322740.091482452
+Severely adverse,Stage 3,Stage 3,C,60,2017,584,9.575743e+06,9101493.78055526
+Severely adverse,Stage 3,Stage 3,C,60,2018,412,8.883794e+06,8445482.693474673
+Severely adverse,Stage 3,Stage 3,D,36,2015,2,697.55,662.7776612662483
+Severely adverse,Stage 3,Stage 3,D,36,2016,180,613338.1,585548.2089698527
+Severely adverse,Stage 3,Stage 3,D,36,2017,407,3.3205148e+06,3172519.1746489643
+Severely adverse,Stage 3,Stage 3,D,36,2018,472,5.384813e+06,5155085.390243265
+Severely adverse,Stage 3,Stage 3,D,60,2014,51,193268.75,184805.85077057086
+Severely adverse,Stage 3,Stage 3,D,60,2015,127,1.04366106e+06,997030.7878093383
+Severely adverse,Stage 3,Stage 3,D,60,2016,183,2.2528855e+06,2162950.9309650837
+Severely adverse,Stage 3,Stage 3,D,60,2017,302,5.2305945e+06,5025430.383633832
+Severely adverse,Stage 3,Stage 3,D,60,2018,407,8.037635e+06,7734727.07745696
+Severely adverse,Stage 3,Stage 3,E,36,2015,1,1431.69,1368.2998850850472
+Severely adverse,Stage 3,Stage 3,E,36,2016,61,179246.34,173037.53695180576
+Severely adverse,Stage 3,Stage 3,E,36,2017,127,1.216842e+06,1178687.5272966013
+Severely adverse,Stage 3,Stage 3,E,36,2018,145,1.5104288e+06,1464461.341538077
+Severely adverse,Stage 3,Stage 3,E,60,2014,27,103335.22,99586.51875763597
+Severely adverse,Stage 3,Stage 3,E,60,2015,110,1.0041731e+06,965200.9366658786
+Severely adverse,Stage 3,Stage 3,E,60,2016,139,1.8571385e+06,1802614.9603816392
+Severely adverse,Stage 3,Stage 3,E,60,2017,146,2.3635602e+06,2304969.4974970645
+Severely adverse,Stage 3,Stage 3,E,60,2018,175,3.261771e+06,3185300.2796974406
+Severely adverse,Stage 3,Stage 3,F,36,2016,14,57979.38,56596.51785152094
+Severely adverse,Stage 3,Stage 3,F,36,2017,15,115806.1,113760.8967865708
+Severely adverse,Stage 3,Stage 3,F,36,2018,6,21424.57,21026.564561613304
+Severely adverse,Stage 3,Stage 3,F,60,2013,1,286.36,278.86447536878325
+Severely adverse,Stage 3,Stage 3,F,60,2014,6,32371.76,31498.583797744748
+Severely adverse,Stage 3,Stage 3,F,60,2015,32,350617.3,340765.7854397452
+Severely adverse,Stage 3,Stage 3,F,60,2016,54,745395.1,729380.676021699
+Severely adverse,Stage 3,Stage 3,F,60,2017,76,1.2611839e+06,1244644.3608042165
+Severely adverse,Stage 3,Stage 3,F,60,2018,63,1.2143026e+06,1197241.188038196
+Severely adverse,Stage 3,Stage 3,G,36,2016,3,13134.25,12893.718411134214
+Severely adverse,Stage 3,Stage 3,G,36,2017,12,180371.8,177504.67989087792
+Severely adverse,Stage 3,Stage 3,G,36,2018,4,29808.309,29325.34660964717
+Severely adverse,Stage 3,Stage 3,G,60,2014,3,6296.57,6151.978105147832
+Severely adverse,Stage 3,Stage 3,G,60,2015,11,135912.8,133286.97678596227
+Severely adverse,Stage 3,Stage 3,G,60,2016,16,195211.86,192474.4829361945
+Severely adverse,Stage 3,Stage 3,G,60,2017,54,969455.75,958924.6336227811
+Severely adverse,Stage 3,Stage 3,G,60,2018,15,309098.9,305677.4985172169
+Upside,Stage 1,Stage 1,A,36,2015,5,2305.44,0.0
+Upside,Stage 1,Stage 1,A,36,2016,17552,3.2986664e+07,446240.73497125
+Upside,Stage 1,Stage 1,A,36,2017,47598,3.2230605e+08,8763294.063176533
+Upside,Stage 1,Stage 1,A,36,2018,108362,1.2927827e+09,39414635.05402584
+Upside,Stage 1,Stage 1,A,60,2014,213,579150.56,7877.026911428775
+Upside,Stage 1,Stage 1,A,60,2015,1368,8.3784445e+06,214030.03609364052
+Upside,Stage 1,Stage 1,A,60,2016,2189,2.0985462e+07,713674.1938333866
+Upside,Stage 1,Stage 1,A,60,2017,1858,3.0180014e+07,1209883.0117849289
+Upside,Stage 1,Stage 1,A,60,2018,11528,2.4978822e+08,8366756.216543264
+Upside,Stage 1,Stage 1,B,36,2015,8,3063.6301,0.547326537365848
+Upside,Stage 1,Stage 1,B,36,2016,27749,5.5746376e+07,1266662.5177708429
+Upside,Stage 1,Stage 1,B,36,2017,59485,3.508952e+08,14314164.281051697
+Upside,Stage 1,Stage 1,B,36,2018,82094,8.72104e+08,40162616.28727101
+Upside,Stage 1,Stage 1,B,60,2014,1781,5.0342165e+06,86634.98730435038
+Upside,Stage 1,Stage 1,B,60,2015,9612,6.2945804e+07,2027627.3331198469
+Upside,Stage 1,Stage 1,B,60,2016,10166,1.09897736e+08,4714920.063045964
+Upside,Stage 1,Stage 1,B,60,2017,17030,2.8042253e+08,14662275.778082233
+Upside,Stage 1,Stage 1,B,60,2018,37666,7.749395e+08,39795232.980243005
+Upside,Stage 1,Stage 1,C,36,2015,8,3705.3398,20.95318604728077
+Upside,Stage 1,Stage 1,C,36,2016,18634,4.033412e+07,1280461.0480980312
+Upside,Stage 1,Stage 1,C,36,2017,40174,2.387072e+08,13048814.186918838
+Upside,Stage 1,Stage 1,C,36,2018,59726,6.070598e+08,36012512.362838835
+Upside,Stage 1,Stage 1,C,60,2014,3276,7.837952e+06,157391.41240247717
+Upside,Stage 1,Stage 1,C,60,2015,13203,9.0414584e+07,3929724.690283796
+Upside,Stage 1,Stage 1,C,60,2016,16465,1.8084205e+08,10459563.525247911
+Upside,Stage 1,Stage 1,C,60,2017,34477,5.3556243e+08,36935651.25791364
+Upside,Stage 1,Stage 1,C,60,2018,42384,8.298492e+08,58955198.735429816
+Upside,Stage 1,Stage 1,D,36,2015,7,4881.55,3.5159712269448358
+Upside,Stage 1,Stage 1,D,36,2016,5940,1.519307e+07,632061.6191833613
+Upside,Stage 1,Stage 1,D,36,2017,13227,8.74704e+07,5885524.96992962
+Upside,Stage 1,Stage 1,D,36,2018,25869,2.5556002e+08,17647531.61141431
+Upside,Stage 1,Stage 1,D,60,2013,3,2671.9001,0.0
+Upside,Stage 1,Stage 1,D,60,2014,2745,6.4917745e+06,153033.26766074085
+Upside,Stage 1,Stage 1,D,60,2015,7044,5.097389e+07,2824283.290926674
+Upside,Stage 1,Stage 1,D,60,2016,7161,8.379206e+07,6262620.232808579
+Upside,Stage 1,Stage 1,D,60,2017,11438,1.7945326e+08,16326687.371970708
+Upside,Stage 1,Stage 1,D,60,2018,25815,4.772892e+08,44760990.77013295
+Upside,Stage 1,Stage 1,E,36,2015,3,1403.39,0.0
+Upside,Stage 1,Stage 1,E,36,2016,1152,2.5764585e+06,124331.92766896708
+Upside,Stage 1,Stage 1,E,36,2017,3094,2.1650784e+07,1674305.0127022543
+Upside,Stage 1,Stage 1,E,36,2018,6458,5.988265e+07,4227528.657635222
+Upside,Stage 1,Stage 1,E,60,2014,1332,3.5303e+06,101122.22868919157
+Upside,Stage 1,Stage 1,E,60,2015,4653,3.5146332e+07,2225244.7439023857
+Upside,Stage 1,Stage 1,E,60,2016,3799,4.6617484e+07,4166525.915042111
+Upside,Stage 1,Stage 1,E,60,2017,4099,6.5380084e+07,7095138.807039704
+Upside,Stage 1,Stage 1,E,60,2018,6883,1.2587809e+08,14247751.867620565
+Upside,Stage 1,Stage 1,F,36,2016,219,393161.25,18831.232281127657
+Upside,Stage 1,Stage 1,F,36,2017,358,2.5970985e+06,226827.50422427227
+Upside,Stage 1,Stage 1,F,36,2018,194,1.2765796e+06,112957.74976029524
+Upside,Stage 1,Stage 1,F,60,2014,330,991871.44,32285.863684554548
+Upside,Stage 1,Stage 1,F,60,2015,1099,9.012186e+06,646787.9616088724
+Upside,Stage 1,Stage 1,F,60,2016,1267,1.5972942e+07,1647731.5445788144
+Upside,Stage 1,Stage 1,F,60,2017,1429,2.3646436e+07,2971501.2596627953
+Upside,Stage 1,Stage 1,F,60,2018,1832,3.415888e+07,4298967.272573661
+Upside,Stage 1,Stage 1,G,36,2015,2,1833.5701,0.0
+Upside,Stage 1,Stage 1,G,36,2016,25,53079.64,2233.7065102251936
+Upside,Stage 1,Stage 1,G,36,2017,156,1.4284436e+06,133821.17032315925
+Upside,Stage 1,Stage 1,G,36,2018,70,630096.9,57280.9214251018
+Upside,Stage 1,Stage 1,G,60,2013,1,507.28,0.0
+Upside,Stage 1,Stage 1,G,60,2014,99,271032.28,9090.930209094167
+Upside,Stage 1,Stage 1,G,60,2015,167,1.3949885e+06,112178.25916924495
+Upside,Stage 1,Stage 1,G,60,2016,316,3.9577705e+06,449519.41767169983
+Upside,Stage 1,Stage 1,G,60,2017,718,1.3070621e+07,1820091.9338146746
+Upside,Stage 1,Stage 1,G,60,2018,343,7.060819e+06,877986.9593500501
+Upside,Stage 2,Credit score has fallen,A,36,2015,1,1380.39,0.0
+Upside,Stage 2,Credit score has fallen,A,36,2016,976,1.3744906e+06,27663.500513910003
+Upside,Stage 2,Credit score has fallen,A,36,2017,1347,7.1158465e+06,351276.53360190196
+Upside,Stage 2,Credit score has fallen,A,36,2018,1040,1.0117522e+07,745117.0770883757
+Upside,Stage 2,Credit score has fallen,A,60,2014,13,39993.22,758.9144621335594
+Upside,Stage 2,Credit score has fallen,A,60,2015,34,223380.44,9998.665590326214
+Upside,Stage 2,Credit score has fallen,A,60,2016,79,708551.6,50145.77397653454
+Upside,Stage 2,Credit score has fallen,A,60,2017,38,558532.1,67077.40441229507
+Upside,Stage 2,Credit score has fallen,A,60,2018,35,774230.0,104260.8866600541
+Upside,Stage 2,Credit score has fallen,B,36,2015,14,6839.09,0.0
+Upside,Stage 2,Credit score has fallen,B,36,2016,4427,6.795986e+06,194249.1716574923
+Upside,Stage 2,Credit score has fallen,B,36,2017,5837,2.690776e+07,1589383.8929571377
+Upside,Stage 2,Credit score has fallen,B,36,2018,2994,2.54026e+07,2181011.02649273
+Upside,Stage 2,Credit score has fallen,B,60,2014,155,392977.97,8376.002207981628
+Upside,Stage 2,Credit score has fallen,B,60,2015,682,4.0640852e+06,198313.75217044514
+Upside,Stage 2,Credit score has fallen,B,60,2016,622,6.0303375e+06,489806.979060502
+Upside,Stage 2,Credit score has fallen,B,60,2017,612,9.483561e+06,1210380.4257306373
+Upside,Stage 2,Credit score has fallen,B,60,2018,481,9.691052e+06,1598699.6371351043
+Upside,Stage 2,Credit score has fallen,C,36,2015,7,3033.04,0.21039705626778957
+Upside,Stage 2,Credit score has fallen,C,36,2016,5040,8.241845e+06,310053.4885267836
+Upside,Stage 2,Credit score has fallen,C,36,2017,7443,3.4405384e+07,2524986.7557869456
+Upside,Stage 2,Credit score has fallen,C,36,2018,4506,3.601594e+07,3646214.1137540042
+Upside,Stage 2,Credit score has fallen,C,60,2014,559,1.163942e+06,28601.41979132445
+Upside,Stage 2,Credit score has fallen,C,60,2015,1912,1.2011832e+07,725496.4292752298
+Upside,Stage 2,Credit score has fallen,C,60,2016,2197,2.2030076e+07,2170654.188804332
+Upside,Stage 2,Credit score has fallen,C,60,2017,3084,4.270226e+07,6022114.057295177
+Upside,Stage 2,Credit score has fallen,C,60,2018,1447,2.5692156e+07,4633269.386227064
+Upside,Stage 2,Credit score has fallen,D,36,2015,8,4409.23,0.0
+Upside,Stage 2,Credit score has fallen,D,36,2016,2138,3.9037552e+06,179280.83768215566
+Upside,Stage 2,Credit score has fallen,D,36,2017,3233,1.6157603e+07,1386630.5209708023
+Upside,Stage 2,Credit score has fallen,D,36,2018,2908,2.1958632e+07,2462388.7850969126
+Upside,Stage 2,Credit score has fallen,D,60,2014,688,1.4680684e+06,41425.823089952755
+Upside,Stage 2,Credit score has fallen,D,60,2015,1542,1.0104923e+07,743818.4395727955
+Upside,Stage 2,Credit score has fallen,D,60,2016,1523,1.6546065e+07,1961783.4286572176
+Upside,Stage 2,Credit score has fallen,D,60,2017,1666,2.3643316e+07,3980802.9954959685
+Upside,Stage 2,Credit score has fallen,D,60,2018,1638,2.746055e+07,5670210.541848435
+Upside,Stage 2,Credit score has fallen,E,36,2016,536,912983.3,49303.33708890914
+Upside,Stage 2,Credit score has fallen,E,36,2017,991,5.144535e+06,496472.0308830992
+Upside,Stage 2,Credit score has fallen,E,36,2018,843,5.1230365e+06,578228.1412028782
+Upside,Stage 2,Credit score has fallen,E,60,2014,392,981678.0,31733.167374301876
+Upside,Stage 2,Credit score has fallen,E,60,2015,1281,8.92766e+06,730754.0001339876
+Upside,Stage 2,Credit score has fallen,E,60,2016,988,1.0885235e+07,1452754.835205282
+Upside,Stage 2,Credit score has fallen,E,60,2017,760,1.0995878e+07,2091675.9613742935
+Upside,Stage 2,Credit score has fallen,E,60,2018,610,1.0232391e+07,2352017.9581102347
+Upside,Stage 2,Credit score has fallen,F,36,2016,140,183049.19,9060.283188091333
+Upside,Stage 2,Credit score has fallen,F,36,2017,134,713454.25,72687.8455740198
+Upside,Stage 2,Credit score has fallen,F,36,2018,35,157655.03,21283.33856998604
+Upside,Stage 2,Credit score has fallen,F,60,2014,121,333200.7,11970.016320325161
+Upside,Stage 2,Credit score has fallen,F,60,2015,368,2.9233282e+06,256161.63039952924
+Upside,Stage 2,Credit score has fallen,F,60,2016,378,4.53215e+06,682473.855313602
+Upside,Stage 2,Credit score has fallen,F,60,2017,329,4.88297e+06,1007454.3472506761
+Upside,Stage 2,Credit score has fallen,F,60,2018,215,3.770471e+06,880936.2817770699
+Upside,Stage 2,Credit score has fallen,G,36,2016,24,21389.3,1287.1838606264946
+Upside,Stage 2,Credit score has fallen,G,36,2017,52,393026.1,41079.17938486053
+Upside,Stage 2,Credit score has fallen,G,36,2018,17,78058.75,9372.50620697198
+Upside,Stage 2,Credit score has fallen,G,60,2014,43,113237.02,4426.512574412384
+Upside,Stage 2,Credit score has fallen,G,60,2015,71,532053.9,52623.45042482186
+Upside,Stage 2,Credit score has fallen,G,60,2016,118,1.487769e+06,243160.7376915944
+Upside,Stage 2,Credit score has fallen,G,60,2017,191,3.0675688e+06,679131.6455498945
+Upside,Stage 2,Credit score has fallen,G,60,2018,42,716736.44,170652.38735744747
+Upside,Stage 2,Hardship plan,C,36,2016,1,4263.62,164.57493880121342
+Upside,Stage 2,Hardship plan,C,36,2018,1,25665.48,2847.33241040605
+Upside,Stage 2,Hardship plan,C,60,2015,1,9806.05,578.8165472808691
+Upside,Stage 2,Hardship plan,D,36,2017,1,5872.35,637.319413403439
+Upside,Stage 2,PD has risen since origination,A,36,2017,24,146769.94,6452.012310499271
+Upside,Stage 2,PD has risen since origination,A,36,2018,102,1.0071915e+06,49516.007832004514
+Upside,Stage 2,PD has risen since origination,A,60,2017,1,31329.24,2342.433657522227
+Upside,Stage 2,PD has risen since origination,A,60,2018,3,78790.71,5539.113425461994
+Upside,Stage 2,PD has risen since origination,B,36,2017,8,31845.33,1443.864234368642
+Upside,Stage 2,PD has risen since origination,B,36,2018,23,180623.6,8220.910569090871
+Upside,Stage 2,PD has risen since origination,B,60,2016,2,20199.55,930.533945150348
+Upside,Stage 2,PD has risen since origination,B,60,2017,8,126056.35,8030.863512073452
+Upside,Stage 2,PD has risen since origination,B,60,2018,5,88279.09,6891.693767893923
+Upside,Stage 2,PD has risen since origination,C,36,2017,1,942.69,45.07162483262654
+Upside,Stage 2,PD has risen since origination,C,36,2018,2,24724.512,1294.7901650036854
+Upside,Stage 2,PD has risen since origination,C,60,2017,3,42197.63,2763.644367490624
+Upside,Stage 2,PD has risen since origination,C,60,2018,1,10798.45,900.1647287117213
+Upside,Stage 2,PD has risen since origination,D,60,2018,1,30262.5,2040.4502872656694
+Upside,Stage 2,PD has risen since origination,E,36,2018,1,703.21,30.36260271201619
+Upside,Stage 2,Payment missed (1 to 89 days),A,36,2015,2,1893.42,574.0997320823244
+Upside,Stage 2,Payment missed (1 to 89 days),A,36,2016,288,714814.3,389670.1593133231
+Upside,Stage 2,Payment missed (1 to 89 days),A,36,2017,548,4.4359145e+06,2468693.542354656
+Upside,Stage 2,Payment missed (1 to 89 days),A,36,2018,700,9.367133e+06,5386100.838450974
+Upside,Stage 2,Payment missed (1 to 89 days),A,60,2014,2,6105.4,3247.4261962622936
+Upside,Stage 2,Payment missed (1 to 89 days),A,60,2015,18,126404.38,71786.34762329528
+Upside,Stage 2,Payment missed (1 to 89 days),A,60,2016,28,316103.6,190011.10207880623
+Upside,Stage 2,Payment missed (1 to 89 days),A,60,2017,19,314388.12,189792.50735436068
+Upside,Stage 2,Payment missed (1 to 89 days),A,60,2018,51,1.0849929e+06,659935.5751070115
+Upside,Stage 2,Payment missed (1 to 89 days),B,36,2015,15,14676.71,5877.506470717352
+Upside,Stage 2,Payment missed (1 to 89 days),B,36,2016,1002,2.6400345e+06,1426142.730045451
+Upside,Stage 2,Payment missed (1 to 89 days),B,36,2017,1586,1.1359336e+07,6320471.446364882
+Upside,Stage 2,Payment missed (1 to 89 days),B,36,2018,1366,1.7061962e+07,10114744.417091902
+Upside,Stage 2,Payment missed (1 to 89 days),B,60,2013,1,803.55,245.96681584966197
+Upside,Stage 2,Payment missed (1 to 89 days),B,60,2014,34,132425.61,76146.03105742633
+Upside,Stage 2,Payment missed (1 to 89 days),B,60,2015,205,1.4541698e+06,781289.4459003733
+Upside,Stage 2,Payment missed (1 to 89 days),B,60,2016,218,2.4915392e+06,1356344.1248632167
+Upside,Stage 2,Payment missed (1 to 89 days),B,60,2017,341,6.052679e+06,3423936.5679666926
+Upside,Stage 2,Payment missed (1 to 89 days),B,60,2018,483,1.1059172e+07,6529663.466876295
+Upside,Stage 2,Payment missed (1 to 89 days),C,36,2015,9,5882.0,2739.6069080891834
+Upside,Stage 2,Payment missed (1 to 89 days),C,36,2016,1116,3.443082e+06,1803974.6302017714
+Upside,Stage 2,Payment missed (1 to 89 days),C,36,2017,1985,1.4480531e+07,8053249.875504982
+Upside,Stage 2,Payment missed (1 to 89 days),C,36,2018,1703,2.0102924e+07,11602522.7014252
+Upside,Stage 2,Payment missed (1 to 89 days),C,60,2013,2,564.72003,178.09964815509701
+Upside,Stage 2,Payment missed (1 to 89 days),C,60,2014,119,332280.0,175813.002336195
+Upside,Stage 2,Payment missed (1 to 89 days),C,60,2015,510,3.9046198e+06,2063586.6524415554
+Upside,Stage 2,Payment missed (1 to 89 days),C,60,2016,650,7.3374365e+06,4015494.5240342407
+Upside,Stage 2,Payment missed (1 to 89 days),C,60,2017,1367,2.3195286e+07,13034491.276848618
+Upside,Stage 2,Payment missed (1 to 89 days),C,60,2018,1044,2.2009474e+07,12726491.367174163
+Upside,Stage 2,Payment missed (1 to 89 days),D,36,2015,9,7960.88,2578.577106223597
+Upside,Stage 2,Payment missed (1 to 89 days),D,36,2016,584,2.0619516e+06,1087847.6320759153
+Upside,Stage 2,Payment missed (1 to 89 days),D,36,2017,1002,8.275184e+06,4472623.7836890295
+Upside,Stage 2,Payment missed (1 to 89 days),D,36,2018,1168,1.3805167e+07,8036753.495659042
+Upside,Stage 2,Payment missed (1 to 89 days),D,60,2014,148,443482.25,220544.26085455803
+Upside,Stage 2,Payment missed (1 to 89 days),D,60,2015,401,3.1669672e+06,1671633.2291779737
+Upside,Stage 2,Payment missed (1 to 89 days),D,60,2016,480,6.0606325e+06,3178001.255519335
+Upside,Stage 2,Payment missed (1 to 89 days),D,60,2017,746,1.2654592e+07,6978939.7680757
+Upside,Stage 2,Payment missed (1 to 89 days),D,60,2018,951,1.8597298e+07,10921420.33752711
+Upside,Stage 2,Payment missed (1 to 89 days),E,36,2015,3,1669.78,664.061304112945
+Upside,Stage 2,Payment missed (1 to 89 days),E,36,2016,158,591261.9,292105.5257455389
+Upside,Stage 2,Payment missed (1 to 89 days),E,36,2017,306,2.771062e+06,1511414.7019332526
+Upside,Stage 2,Payment missed (1 to 89 days),E,36,2018,344,3.4662308e+06,2111642.9167270637
+Upside,Stage 2,Payment missed (1 to 89 days),E,60,2014,112,406867.12,179674.34595394248
+Upside,Stage 2,Payment missed (1 to 89 days),E,60,2015,333,2.8973738e+06,1449288.1019730764
+Upside,Stage 2,Payment missed (1 to 89 days),E,60,2016,369,5.099937e+06,2776335.365659651
+Upside,Stage 2,Payment missed (1 to 89 days),E,60,2017,396,6.9639395e+06,3823463.3898799205
+Upside,Stage 2,Payment missed (1 to 89 days),E,60,2018,416,7.8621965e+06,4640442.345645864
+Upside,Stage 2,Payment missed (1 to 89 days),F,36,2015,2,411.93,257.6018198327511
+Upside,Stage 2,Payment missed (1 to 89 days),F,36,2016,30,94432.95,46517.299376214454
+Upside,Stage 2,Payment missed (1 to 89 days),F,36,2017,52,617777.9,328903.36709848756
+Upside,Stage 2,Payment missed (1 to 89 days),F,36,2018,18,186570.83,109153.7812216916
+Upside,Stage 2,Payment missed (1 to 89 days),F,60,2014,39,140195.14,60957.257513922974
+Upside,Stage 2,Payment missed (1 to 89 days),F,60,2015,100,921110.94,475777.41991137736
+Upside,Stage 2,Payment missed (1 to 89 days),F,60,2016,158,2.4685938e+06,1246579.0374354369
+Upside,Stage 2,Payment missed (1 to 89 days),F,60,2017,194,3.5394518e+06,1971919.375103729
+Upside,Stage 2,Payment missed (1 to 89 days),F,60,2018,143,2.871343e+06,1690595.0460747404
+Upside,Stage 2,Payment missed (1 to 89 days),G,36,2015,1,924.28,569.5365928496988
+Upside,Stage 2,Payment missed (1 to 89 days),G,36,2016,8,27634.59,13666.751113992003
+Upside,Stage 2,Payment missed (1 to 89 days),G,36,2017,31,402114.94,215602.42626940238
+Upside,Stage 2,Payment missed (1 to 89 days),G,36,2018,7,84969.31,43322.358334618635
+Upside,Stage 2,Payment missed (1 to 89 days),G,60,2014,13,40716.6,19311.733801193655
+Upside,Stage 2,Payment missed (1 to 89 days),G,60,2015,19,183368.22,88405.43141123178
+Upside,Stage 2,Payment missed (1 to 89 days),G,60,2016,39,553056.9,250322.63131294062
+Upside,Stage 2,Payment missed (1 to 89 days),G,60,2017,110,2.093167e+06,1133602.4466306458
+Upside,Stage 2,Payment missed (1 to 89 days),G,60,2018,29,657627.56,391244.8267711664
+Upside,Stage 3,Stage 3,A,36,2015,5,4732.87,4392.146007838726
+Upside,Stage 3,Stage 3,A,36,2016,132,384435.62,356944.59644915786
+Upside,Stage 3,Stage 3,A,36,2017,228,1.9588344e+06,1818599.5928988906
+Upside,Stage 3,Stage 3,A,36,2018,217,3.1058965e+06,2883201.6279546544
+Upside,Stage 3,Stage 3,A,60,2014,1,4269.61,3995.894875919506
+Upside,Stage 3,Stage 3,A,60,2015,6,42886.1,40074.35667176188
+Upside,Stage 3,Stage 3,A,60,2016,14,152028.19,142041.39752705453
+Upside,Stage 3,Stage 3,A,60,2017,10,213101.31,199138.1797877491
+Upside,Stage 3,Stage 3,A,60,2018,12,276935.2,258432.74544219466
+Upside,Stage 3,Stage 3,B,36,2015,13,5348.61,4994.603128302412
+Upside,Stage 3,Stage 3,B,36,2016,444,1.3948742e+06,1305608.5030355705
+Upside,Stage 3,Stage 3,B,36,2017,764,5.5377685e+06,5186103.013734459
+Upside,Stage 3,Stage 3,B,36,2018,529,6.81357e+06,6383396.6004217975
+Upside,Stage 3,Stage 3,B,60,2014,10,36346.4,34259.90015921294
+Upside,Stage 3,Stage 3,B,60,2015,87,679404.94,638685.4798153471
+Upside,Stage 3,Stage 3,B,60,2016,93,1.0986049e+06,1033221.3861430428
+Upside,Stage 3,Stage 3,B,60,2017,147,2.597131e+06,2444426.204598118
+Upside,Stage 3,Stage 3,B,60,2018,181,4.345576e+06,4094956.8073082194
+Upside,Stage 3,Stage 3,C,36,2015,9,5014.64,4723.282404592605
+Upside,Stage 3,Stage 3,C,36,2016,434,1.4220269e+06,1341913.9096901324
+Upside,Stage 3,Stage 3,C,36,2017,846,6.158537e+06,5817594.153376974
+Upside,Stage 3,Stage 3,C,36,2018,659,8.144447e+06,7702410.467314804
+Upside,Stage 3,Stage 3,C,60,2014,34,116715.24,110782.4595066845
+Upside,Stage 3,Stage 3,C,60,2015,210,1.6676791e+06,1580427.9280725196
+Upside,Stage 3,Stage 3,C,60,2016,293,3.5008515e+06,3322740.091482452
+Upside,Stage 3,Stage 3,C,60,2017,584,9.575743e+06,9101493.78055526
+Upside,Stage 3,Stage 3,C,60,2018,412,8.883794e+06,8445482.693474673
+Upside,Stage 3,Stage 3,D,36,2015,2,697.55,662.7776612662483
+Upside,Stage 3,Stage 3,D,36,2016,180,613338.1,585548.2089698527
+Upside,Stage 3,Stage 3,D,36,2017,407,3.3205148e+06,3172519.1746489643
+Upside,Stage 3,Stage 3,D,36,2018,472,5.384813e+06,5155085.390243265
+Upside,Stage 3,Stage 3,D,60,2014,51,193268.75,184805.85077057086
+Upside,Stage 3,Stage 3,D,60,2015,127,1.04366106e+06,997030.7878093383
+Upside,Stage 3,Stage 3,D,60,2016,183,2.2528855e+06,2162950.9309650837
+Upside,Stage 3,Stage 3,D,60,2017,302,5.2305945e+06,5025430.383633832
+Upside,Stage 3,Stage 3,D,60,2018,407,8.037635e+06,7734727.07745696
+Upside,Stage 3,Stage 3,E,36,2015,1,1431.69,1368.2998850850472
+Upside,Stage 3,Stage 3,E,36,2016,61,179246.34,173037.53695180576
+Upside,Stage 3,Stage 3,E,36,2017,127,1.216842e+06,1178687.5272966013
+Upside,Stage 3,Stage 3,E,36,2018,145,1.5104288e+06,1464461.341538077
+Upside,Stage 3,Stage 3,E,60,2014,27,103335.22,99586.51875763597
+Upside,Stage 3,Stage 3,E,60,2015,110,1.0041731e+06,965200.9366658786
+Upside,Stage 3,Stage 3,E,60,2016,139,1.8571385e+06,1802614.9603816392
+Upside,Stage 3,Stage 3,E,60,2017,146,2.3635602e+06,2304969.4974970645
+Upside,Stage 3,Stage 3,E,60,2018,175,3.261771e+06,3185300.2796974406
+Upside,Stage 3,Stage 3,F,36,2016,14,57979.38,56596.51785152094
+Upside,Stage 3,Stage 3,F,36,2017,15,115806.1,113760.8967865708
+Upside,Stage 3,Stage 3,F,36,2018,6,21424.57,21026.564561613304
+Upside,Stage 3,Stage 3,F,60,2013,1,286.36,278.86447536878325
+Upside,Stage 3,Stage 3,F,60,2014,6,32371.76,31498.583797744748
+Upside,Stage 3,Stage 3,F,60,2015,32,350617.3,340765.7854397452
+Upside,Stage 3,Stage 3,F,60,2016,54,745395.1,729380.676021699
+Upside,Stage 3,Stage 3,F,60,2017,76,1.2611839e+06,1244644.3608042165
+Upside,Stage 3,Stage 3,F,60,2018,63,1.2143026e+06,1197241.188038196
+Upside,Stage 3,Stage 3,G,36,2016,3,13134.25,12893.718411134214
+Upside,Stage 3,Stage 3,G,36,2017,12,180371.8,177504.67989087792
+Upside,Stage 3,Stage 3,G,36,2018,4,29808.309,29325.34660964717
+Upside,Stage 3,Stage 3,G,60,2014,3,6296.57,6151.978105147832
+Upside,Stage 3,Stage 3,G,60,2015,11,135912.8,133286.97678596227
+Upside,Stage 3,Stage 3,G,60,2016,16,195211.86,192474.4829361945
+Upside,Stage 3,Stage 3,G,60,2017,54,969455.75,958924.6336227811
+Upside,Stage 3,Stage 3,G,60,2018,15,309098.9,305677.4985172169

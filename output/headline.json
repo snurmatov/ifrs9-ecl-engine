@@ -1,0 +1,409 @@
+{
+  "reporting_date": "2019-03-31",
+  "loans": 907904,
+  "exposure": 9510385664.0,
+  "ecl": 870830250.5102098,
+  "coverage": 0.09156623940147815,
+  "stages": [
+    {
+      "stage": 1,
+      "loans": 803958.0,
+      "exposure": 8633401344.0,
+      "ecl": 544705770.6989328,
+      "coverage": 0.06309283548800726,
+      "share_of_exposure": 0.9077866712262069
+    },
+    {
+      "stage": 2,
+      "loans": 94125.0,
+      "exposure": 765642624.0,
+      "ecl": 220119017.77595374,
+      "coverage": 0.2874957726699836,
+      "share_of_exposure": 0.0805059490803001
+    },
+    {
+      "stage": 3,
+      "loans": 9821.0,
+      "exposure": 111340544.0,
+      "ecl": 106005462.03532338,
+      "coverage": 0.952083205515175,
+      "share_of_exposure": 0.011707258562758534
+    },
+    {
+      "stage": "Total",
+      "loans": 907904.0,
+      "exposure": 9510384640.0,
+      "ecl": 870830250.5102099,
+      "coverage": 0.09156624926057774,
+      "share_of_exposure": 0.999999892328236
+    }
+  ],
+  "triggers": [
+    {
+      "trigger": "Credit score has fallen",
+      "loans": 69605,
+      "exposure": 490312416.0,
+      "ecl": 65685082.00368757,
+      "coverage": 0.13396577337272153,
+      "share_of_exposure": 0.05155546963214874
+    },
+    {
+      "trigger": "Hardship plan",
+      "loans": 4,
+      "exposure": 45607.5,
+      "ecl": 4854.430858000711,
+      "coverage": 0.10643931059586056,
+      "share_of_exposure": 4.795546828972874e-06
+    },
+    {
+      "trigger": "PD has risen since origination",
+      "loans": 185,
+      "exposure": 1820714.25,
+      "ecl": 113784.88092084133,
+      "coverage": 0.0624946396288387,
+      "share_of_exposure": 0.0001914448366733268
+    },
+    {
+      "trigger": "Payment missed (1 to 89 days)",
+      "loans": 24331,
+      "exposure": 273463872.0,
+      "ecl": 154315296.46048734,
+      "coverage": 0.5642986597530782,
+      "share_of_exposure": 0.028754236176609993
+    },
+    {
+      "trigger": "Stage 1",
+      "loans": 803958,
+      "exposure": 8633401344.0,
+      "ecl": 544705770.6989328,
+      "coverage": 0.06309283548800726,
+      "share_of_exposure": 0.9077866673469543
+    },
+    {
+      "trigger": "Stage 3",
+      "loans": 9821,
+      "exposure": 111340544.0,
+      "ecl": 106005462.03532338,
+      "coverage": 0.952083205515175,
+      "share_of_exposure": 0.01170725841075182
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "Upside",
+      "weight": 0.39338235294117646,
+      "peak_unemployment": 3.7,
+      "percentile_of_history": 0.3014705882352941,
+      "ecl_if_100pct_weight": 796381022.9369787,
+      "coverage": 0.0837380366131258
+    },
+    {
+      "scenario": "Baseline",
+      "weight": 0.2426470588235294,
+      "peak_unemployment": 4.1,
+      "percentile_of_history": 0.45588235294117646,
+      "ecl_if_100pct_weight": 803617909.3437357,
+      "coverage": 0.08449898224271798
+    },
+    {
+      "scenario": "Adverse",
+      "weight": 0.33088235294117646,
+      "peak_unemployment": 7.0,
+      "percentile_of_history": 0.8455882352941176,
+      "ecl_if_100pct_weight": 978733339.0316367,
+      "coverage": 0.10291205568418436
+    },
+    {
+      "scenario": "Severely adverse",
+      "weight": 0.03308823529411765,
+      "peak_unemployment": 10.0,
+      "percentile_of_history": 1.0,
+      "ecl_if_100pct_weight": 1169808461.6651683,
+      "coverage": 0.12300326222240238
+    },
+    {
+      "scenario": "Probability-weighted",
+      "weight": 1.0,
+      "peak_unemployment": 5.097426470588235,
+      "percentile_of_history": null,
+      "ecl_if_100pct_weight": 870830250.5102098,
+      "coverage": 0.09156623940147815
+    }
+  ],
+  "sensitivity": [
+    {
+      "test": "Macro sensitivity 0.5x the industry's",
+      "ecl": 845378314.5970418,
+      "change": -0.029227206907725067,
+      "stage2_share": null
+    },
+    {
+      "test": "Macro sensitivity 1.5x the industry's",
+      "ecl": 901872396.157846,
+      "change": 0.035646609232337756,
+      "stage2_share": null
+    },
+    {
+      "test": "Satellite model on 'other consumer loans' charge-offs",
+      "ecl": 865789199.6816921,
+      "change": -0.005788786994439188,
+      "stage2_share": null
+    },
+    {
+      "test": "Early repayment ignored",
+      "ecl": 951445482.58509,
+      "change": 0.09257284301693547,
+      "stage2_share": null
+    },
+    {
+      "test": "Weights 30/40/25/5 in place of the measured ones",
+      "ecl": 863535228.4597555,
+      "change": -0.008377088469515348,
+      "stage2_share": null
+    },
+    {
+      "test": "Stage 2 trigger at 1.5x the PD expected at origination",
+      "ecl": 871150061.346648,
+      "change": 0.000367248193607006,
+      "stage2_share": 0.08156537264585495
+    },
+    {
+      "test": "Stage 2 trigger at 2x the PD expected at origination",
+      "ecl": 870800860.3855867,
+      "change": -3.374954488066795e-05,
+      "stage2_share": 0.08037541061639786
+    },
+    {
+      "test": "Stage 2 trigger at any rise of 1 point",
+      "ecl": 958771796.3971622,
+      "change": 0.10098586473704652,
+      "stage2_share": 0.2357884645462036
+    },
+    {
+      "test": "Delinquent loans that paid this month roll at 0.25x the one-missed rate",
+      "ecl": 858699311.9413784,
+      "change": -0.013930313699741181,
+      "stage2_share": null
+    },
+    {
+      "test": "Delinquent loans that paid this month roll at 1x the one-missed rate",
+      "ecl": 895092127.6478734,
+      "change": 0.02786062739948325,
+      "stage2_share": null
+    },
+    {
+      "test": "Recoveries received 6 months after default",
+      "ecl": 863708558.2919008,
+      "change": -0.008178048723200049,
+      "stage2_share": null
+    },
+    {
+      "test": "Recoveries received 24 months after default",
+      "ecl": 883303141.1668859,
+      "change": 0.01432298734382309,
+      "stage2_share": null
+    },
+    {
+      "test": "Score-fall trigger at 620 in place of 640",
+      "ecl": 861862804.4966135,
+      "change": -0.010297582115851411,
+      "stage2_share": 0.06081980839371681
+    },
+    {
+      "test": "Score-fall trigger at 660 in place of 640",
+      "ecl": 881156966.6315308,
+      "change": 0.01185847197576173,
+      "stage2_share": 0.10128112137317657
+    },
+    {
+      "test": "No post-model adjustment",
+      "ecl": 814523675.439056,
+      "change": -0.06465849692079984,
+      "stage2_share": null
+    }
+  ],
+  "backtest": [
+    {
+      "as_at": "2017-03-31",
+      "loans": 806584,
+      "exposure": 8596546700.9189,
+      "predicted_defaults": 66587.30074870287,
+      "actual_defaults": 69146,
+      "predicted_loss": 563695522.1721911,
+      "realised_loss": 602446605.0129192,
+      "loss_ratio_predicted_to_realised": 0.935677149612459,
+      "gini_12m": 0.3561307747085871
+    },
+    {
+      "as_at": "2018-03-31",
+      "loans": 893932,
+      "exposure": 9233471023.802364,
+      "predicted_defaults": 70602.71955381407,
+      "actual_defaults": 73415,
+      "predicted_loss": 575078206.7588084,
+      "realised_loss": 652399600.4032569,
+      "loss_ratio_predicted_to_realised": 0.8814815435253867,
+      "gini_12m": 0.35170637552171735
+    }
+  ],
+  "validation": [
+    {
+      "sample": "Development: issued Jul 2012 to Dec 2015",
+      "loans": 826382,
+      "default_rate_12m": 0.03705671227108044,
+      "mean_predicted": 0.037022568242018127,
+      "gini": 0.38021772071629156,
+      "ks": 0.2760143196778258
+    },
+    {
+      "sample": "Out-of-time test: issued 2016 to 2017",
+      "loans": 877986,
+      "default_rate_12m": 0.045497308613121394,
+      "mean_predicted": 0.034091840049595555,
+      "gini": 0.369697919275648,
+      "ks": 0.26584134882984584
+    }
+  ],
+  "benchmarks": [
+    {
+      "model": "Scorecard (champion, no lender grade)",
+      "out_of_time_gini": 0.369697919275648
+    },
+    {
+      "model": "Lending Club sub-grade alone",
+      "out_of_time_gini": 0.4063857098090011
+    },
+    {
+      "model": "Scorecard plus sub-grade (challenger)",
+      "out_of_time_gini": 0.43287453568737533
+    },
+    {
+      "model": "Gradient boosting on the same inputs (challenger)",
+      "out_of_time_gini": 0.4061842118608008
+    },
+    {
+      "model": "Scorecard, 36-month loans",
+      "out_of_time_gini": 0.35856334478174046
+    },
+    {
+      "model": "Scorecard, 60-month loans",
+      "out_of_time_gini": 0.37214034025784826
+    }
+  ],
+  "features": [
+    "fico",
+    "dti",
+    "revol_util",
+    "log_income",
+    "loan_to_income",
+    "instalment_to_income",
+    "inquiries",
+    "accounts_opened_24m",
+    "card_utilisation",
+    "mortgage_accounts",
+    "months_since_inquiry",
+    "cards_over_75pct",
+    "log_credit_limit",
+    "term_60",
+    "home",
+    "purpose",
+    "verified",
+    "emp_length"
+  ],
+  "psi_dev_to_oot": 0.014614023127271124,
+  "psi_dev_to_book": 0.05695044888432599,
+  "lgd_by_term": {
+    "36": 0.9117496944437231,
+    "60": 0.9165332630643328
+  },
+  "lgd_undiscounted": {
+    "36": 0.8981017480341842,
+    "60": 0.8995841533299654
+  },
+  "lgd_loans": 119413,
+  "roll_rates": {
+    "one_payment_missed": 0.6607990506329114,
+    "two_payments_missed": 0.7968041974719771,
+    "monthly_default_flow": 6682.0,
+    "stock_one_missed": 10112,
+    "stock_two_missed": 8386
+  },
+  "satellite": {
+    "coefficients": {
+      "constant": -0.4376502746422807,
+      "change_in_unemployment_4q": 0.0563660225871615,
+      "lagged_logit": 0.8805989535434288
+    },
+    "t": {
+      "constant": -5.076649378329082,
+      "change_in_unemployment_4q": 6.333588842965431,
+      "lagged_logit": 38.222576734929355
+    },
+    "r2": 0.948584219378156,
+    "durbin_watson": 2.0488754779747933,
+    "quarters": 132,
+    "change_coefficient_to_2006": 0.04672110045489708,
+    "change_coefficient_other_consumer": 0.05233001906777546
+  },
+  "weights": {
+    "Upside": 0.39338235294117646,
+    "Baseline": 0.2426470588235294,
+    "Adverse": 0.33088235294117646,
+    "Severely adverse": 0.03308823529411765
+  },
+  "severity": {
+    "Upside": -0.09999999999999964,
+    "Baseline": 0.2999999999999998,
+    "Adverse": 3.2,
+    "Severely adverse": 6.2
+  },
+  "history_mean_rise": 1.2533088235294116,
+  "weighted_scenario_rise": 1.2974264705882352,
+  "peak_shift": {
+    "Upside": 0.05416522984060407,
+    "Baseline": 0.051834432205852515,
+    "Adverse": 0.45866679747693784,
+    "Severely adverse": 0.8988669064443078
+  },
+  "period_effects_default": [
+    -0.04839190260094469,
+    -0.1208530197398414,
+    -0.2924130072316531,
+    -0.4150542902711479,
+    -0.4341960466896088,
+    -0.3002412422919544
+  ],
+  "resolved_36m_2012_14": {
+    "prepay": 0.5272302284063093,
+    "mature": 0.3463763581371665,
+    "default": 0.12639341345652427
+  },
+  "uplift_weighted_vs_baseline": 0.08363718675876974,
+  "hazard_fit_ratio_by_band": [
+    0.9795814027690588,
+    1.0132639180116831,
+    1.0229206268179585,
+    1.057815050304715,
+    1.0422582584244235,
+    1.0185860187010134,
+    0.985750720640897,
+    1.0056484575262985,
+    0.9863951155131446,
+    0.9642519385422321,
+    0.9720361616998353,
+    0.9700911846323146,
+    0.986620971124456,
+    0.9824222971056847,
+    0.9878803805508114,
+    0.9961246337907256,
+    1.031292097128607,
+    1.0226557524489297,
+    1.0056261635151489,
+    0.9989192455333775
+  ],
+  "post_model_adjustment": 1.1015992037387998,
+  "ecl_before_adjustment": 814523675.439056,
+  "no_conditioning_ecl": null,
+  "mean_pd_12m_performing": 0.0706488416325254,
+  "refreshed_score_share": 0.989902169036523
+}

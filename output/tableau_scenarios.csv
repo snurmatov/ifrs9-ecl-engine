@@ -1,0 +1,85 @@
+quarter,scenario,unemployment_rate
+2019Q1,Upside,3.7
+2019Q2,Upside,3.6
+2019Q3,Upside,3.5
+2019Q4,Upside,3.4
+2020Q1,Upside,3.4
+2020Q2,Upside,3.3
+2020Q3,Upside,3.3
+2020Q4,Upside,3.3
+2021Q1,Upside,3.3
+2021Q2,Upside,3.3
+2021Q3,Upside,3.3
+2021Q4,Upside,3.3
+2022Q1,Upside,3.3
+2022Q2,Upside,3.3666666666666667
+2022Q3,Upside,3.433333333333333
+2022Q4,Upside,3.4999999999999996
+2023Q1,Upside,3.5666666666666664
+2023Q2,Upside,3.633333333333333
+2023Q3,Upside,3.6999999999999997
+2023Q4,Upside,3.7666666666666666
+2024Q1,Upside,3.833333333333333
+2019Q1,Baseline,3.7
+2019Q2,Baseline,3.6
+2019Q3,Baseline,3.6
+2019Q4,Baseline,3.6
+2020Q1,Baseline,3.6
+2020Q2,Baseline,3.6
+2020Q3,Baseline,3.7
+2020Q4,Baseline,3.8
+2021Q1,Baseline,3.9
+2021Q2,Baseline,4.0
+2021Q3,Baseline,4.0
+2021Q4,Baseline,4.0
+2022Q1,Baseline,4.1
+2022Q2,Baseline,4.1
+2022Q3,Baseline,4.1
+2022Q4,Baseline,4.1
+2023Q1,Baseline,4.1
+2023Q2,Baseline,4.1
+2023Q3,Baseline,4.1
+2023Q4,Baseline,4.1
+2024Q1,Baseline,4.1
+2019Q1,Adverse,4.3
+2019Q2,Adverse,5.1
+2019Q3,Adverse,5.7
+2019Q4,Adverse,6.2
+2020Q1,Adverse,6.6
+2020Q2,Adverse,6.8
+2020Q3,Adverse,7.0
+2020Q4,Adverse,7.0
+2021Q1,Adverse,6.9
+2021Q2,Adverse,6.7
+2021Q3,Adverse,6.6
+2021Q4,Adverse,6.4
+2022Q1,Adverse,6.3
+2022Q2,Adverse,6.116666666666666
+2022Q3,Adverse,5.933333333333334
+2022Q4,Adverse,5.75
+2023Q1,Adverse,5.566666666666666
+2023Q2,Adverse,5.383333333333333
+2023Q3,Adverse,5.199999999999999
+2023Q4,Adverse,5.016666666666666
+2024Q1,Adverse,4.833333333333333
+2019Q1,Severely adverse,4.7
+2019Q2,Severely adverse,6.3
+2019Q3,Severely adverse,7.5
+2019Q4,Severely adverse,8.4
+2020Q1,Severely adverse,9.2
+2020Q2,Severely adverse,9.7
+2020Q3,Severely adverse,10.0
+2020Q4,Severely adverse,9.9
+2021Q1,Severely adverse,9.7
+2021Q2,Severely adverse,9.5
+2021Q3,Severely adverse,9.2
+2021Q4,Severely adverse,8.9
+2022Q1,Severely adverse,8.6
+2022Q2,Severely adverse,8.225
+2022Q3,Severely adverse,7.8500000000000005
+2022Q4,Severely adverse,7.475
+2023Q1,Severely adverse,7.1
+2023Q2,Severely adverse,6.724999999999999
+2023Q3,Severely adverse,6.35
+2023Q4,Severely adverse,5.975
+2024Q1,Severely adverse,5.6
